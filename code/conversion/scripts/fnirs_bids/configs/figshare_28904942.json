@@ -1,0 +1,43 @@
+{
+ "formats": [
+  "snirf"
+ ],
+ "include_regex": "FNIRS_SNIRF\\.zip!FNIRS_SNIRF/[LR]_\\d+_session\\d+_(?:left|right)\\d\\.snirf$",
+ "subject_regex": "/[LR]_(\\d+)_session\\d+_",
+ "session_regex": "_session(\\d+)_",
+ "task_regex": "_session\\d+_(left|right)\\d\\.snirf$",
+ "run_regex": "_(?:left|right)(\\d)\\.snirf$",
+ "group_regex": "/([LR])_\\d+_session",
+ "subjects_expected": 16,
+ "subjects_evidence": "16 subject numbers 01-16 in the file names; paper: Sixteen patients with upper limb hemiparesis",
+ "paper_doi": "10.1038/s41597-026-06803-5",
+ "signal_type": "optical density at 760/850 nm (source README: 'The fNIRS signal comprises optical density data'); the SNIRF files label it raw-DC (dataType 1)",
+ "coord_description": "Optode positions as stored in the source SNIRF probe, on a template head with 10-5 landmarks (probe landmarkPos3D); the frame is not named in the source, positions were not digitised per subject",
+ "events_note": "Task label = target hand of the run (task-left, task-right); session = rehabilitation session 1-6 (session 1 = first day of rehabilitation); run = run number in the file name. Source README: 'flash_l' / 'flash_r' = side of the flashing visual stimulus; the stimulus on the target side is the movement cue, the other side is non-target (no movement).",
+ "participants_note": [
+  "group = side of the paretic limb (L or R), from the source file names (source README field 2).",
+  "Clinical scales are in 'Patients scales.xlsx' of the release and are not copied."
+ ],
+ "not_converted_note": "Not converted: EEG recordings (EEG_FIF.zip, EEG_EDF.zip, with ECG and EMG), the FIF copies of the fNIRS recordings (FNIRS_FIF.zip), the event tables events/*_evt.txt, Preprocessing.ipynb and Patients scales.xlsx. They stay available from the source repository.",
+ "data_type_override": {
+  "dataType": 99999,
+  "dataTypeLabel": "dOD",
+  "evidence": "release README.txt: 'The fNIRS signal comprises optical density data recorded at wavelengths of 760 nm and 850 nm' (the SNIRF files store dataType 1, dataTypeLabel raw-DC)"
+ },
+ "events_file": {
+  "from": "!FNIRS_SNIRF/([^/]+)\\.snirf$",
+  "to": "!events/\\1_evt.txt",
+  "format": "table",
+  "sample_col": 0,
+  "code_col": 2,
+  "code_map": {
+   "1": "flash_l",
+   "2": "flash_r"
+  },
+  "replace_stim": true
+ },
+ "events_source_note": "events.tsv from the release files events/<recording>_evt.txt (rows: sample index, 0, code; onset = sample / sampling rate); code 1 = flash_l and 2 = flash_r as labelled by the release FIF annotations (checked on 6 recordings: 72/72 labels agree, onsets within 1e-5 s). The SNIRF stim groups (a placeholder list of 24 identical code-32 events, mostly after the end of the recording) are kept in the SNIRF files as released",
+ "known_gaps": [
+  "the SNIRF stim groups of the release hold a placeholder list (24 identical code-32 events); they are kept in the SNIRF files as released, events.tsv holds the release's events/*_evt.txt events"
+ ]
+}

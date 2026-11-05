@@ -59,3 +59,9 @@ EEG and fNIRS data are provided in the FIF format, which is compatible with the 
 
 - the SNIRF stim groups of the release hold a placeholder list (24 identical code-32 events); they are kept in the SNIRF files as released, events.tsv holds the release's events/*_evt.txt events.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_28904942/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 8 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41597-026-06803-5
