@@ -1,0 +1,92 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Medvedeva, Aleksandra": {
+      "orcid": "0009-0006-9998-4741"
+    },
+    "Syrov, Nikolay": {
+      "orcid": "0000-0002-8253-9426"
+    },
+    "Yakovlev, Lev": {
+      "orcid": "0000-0001-6609-8176"
+    },
+    "Alieva, Yana": {
+      "orcid": "0009-0003-1739-1087"
+    },
+    "Berkmush-Antipova, Artemiy": {
+      "orcid": "0000-0001-9350-0845"
+    },
+    "Ivanova, Galina": {
+      "orcid": "0000-0003-3180-5525"
+    },
+    "Kaplan, Alexander": {
+      "orcid": "0000-0002-3912-4639"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28904942",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-06803-5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000777",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000777",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "5.32 GB (476 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Multisession fNIRS and EEG recordings from post-stroke patients undergoing motor rehabilitation, acquired during movements of the intact and the paretic hand. This copy contains 475 fNIRS recordings (optical density at 760/850 nm, NIRx) from 16 subjects across up to six rehabilitation sessions, converted to BIDS-NIRS in SNIRF format. Events mark the side of a flashing visual cue, and the cue on the target side is the movement cue.",
+  "methods_description": "fNIRS was recorded with a NIRx device at 760 and 850 nm, with optode positions on a template head. Participants performed left- or right-hand movements cued by flashing visual stimuli across rehabilitation sessions 1-6. EEG, ECG and EMG were also recorded in the source release, but only the fNIRS data were converted here.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "Stroke Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071939"
+    },
+    {
+      "term": "motor recovery"
+    },
+    {
+      "term": "hand movement"
+    }
+  ],
+  "source_hash": "43b81045b71e25b3f724a37c896756e68ec8d69ccc63befd0ce325b76084370a"
+}
