@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions as stored in the source SNIRF probe, on a template head with 10-5 landmarks (probe landmarkPos3D); the frame is not named in the source, positions were not digitised per subject"
+}

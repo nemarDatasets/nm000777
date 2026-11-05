@@ -1,0 +1,61 @@
+# Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+EEG and fNIRS data are provided in the FIF format, which is compatible with the MNE-Python library (Gramfort et al., 2013). In addition, EEG recordings are also available in EDF format, and fNIRS recordings in .snirf format. The fNIRS .snirf files are accompanied by event files as .txt tables, [...]
+
+## Source
+
+- Repository: figshare (figshare:28904942)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.28904942
+- URL: https://doi.org/10.6084/m9.figshare.28904942
+- Creators (repository metadata): Medvedeva, Aleksandra; Syrov, Nikolay; Yakovlev, Lev; Alieva, Yana; Berkmush-Antipova, Artemiy; Ivanova, Galina; Kaplan, Alexander
+- Publication year: 2025
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1038/s41597-026-06803-5 (Multisession fNIRS-EEG data of Post-Stroke Motor Recovery. Recordings During Intact and Paretic Hand Movements) [dataset config (reviewed)]
+
+## Contents of this copy
+
+- Recordings converted: 475 of 475 selected (snirf files in the release); subjects: 16; total duration: 23.201 h.
+- fNIRS recording files found by the census, by format: {'snirf': 475}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'fif': 940, 'edf': 478, 'ipynb': 1, 'xlsx': 1}. They stay available from the source repository.
+- Not converted: EEG recordings (EEG_FIF.zip, EEG_EDF.zip, with ECG and EMG), the FIF copies of the fNIRS recordings (FNIRS_FIF.zip), the event tables events/*_evt.txt, Preprocessing.ipynb and Patients scales.xlsx. They stay available from the source repository.
+- Tasks (BIDS task labels): left, right.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type: optical density at 760/850 nm (source README: 'The fNIRS signal comprises optical density data'); the SNIRF files label it raw-DC (dataType 1)
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWOPTICALDENSITY': 66500}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 16 converted subjects. Columns group come from the source participants.tsv or the recording file headers (16 subjects).
+- group = side of the paretic limb (L or R), from the source file names (source README field 2).
+- Clinical scales are in 'Patients scales.xlsx' of the release and are not copied.
+- Census value, population: Stroke (source: paper (gold)).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 475 of 475 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: dataTimeSeries stored channel x time in the source is written time x channel (SNIRF layout); values unchanged; events.tsv from the release files events/<recording>_evt.txt (rows: sample index, 0, code; onset = sample / sampling rate); code 1 = flash_l and 2 = flash_r as labelled by the release FIF annotations (checked on 6 recordings: 72/72 labels agree, onsets within 1e-5 s). The SNIRF stim groups (a placeholder list of 24 identical code-32 events, mostly after the end of the recording) are kept in the SNIRF files as released; measurementList dataType of 140 channels set to 99999/dOD (release README.txt: 'The fNIRS signal comprises optical density data recorded at wavelengths of 760 nm and 850 nm' (the SNIRF files store dataType 1, dataTypeLabel raw-DC)); values unchanged.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source SNIRF probe, on a template head with 10-5 landmarks (probe landmarkPos3D); the frame is not named in the source, positions were not digitised per subject
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 5698 events over all runs, one events.tsv per run with events. For 475 runs the events come from release files other than the recording file or from the schedule the release states (see the notes below); the SNIRF stim groups are kept as in the source.
+- Task label = target hand of the run (task-left, task-right); session = rehabilitation session 1-6 (session 1 = first day of rehabilitation); run = run number in the file name. Source README: 'flash_l' / 'flash_r' = side of the flashing visual stimulus; the stimulus on the target side is the movement cue, the other side is non-target (no movement).
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): 32.
+
+## Known gaps
+
+- the SNIRF stim groups of the release hold a placeholder list (24 identical code-32 events); they are kept in the SNIRF files as released, events.tsv holds the release's events/*_evt.txt events.
+
