@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/figshare_28904942/ unchanged (7 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "Multisession fNIRS-EEG of intact and paretic hand movements after stroke (Medvedeva et al. 2026)" (was "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (7 files, 5,593,179,123 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 778b30764e, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

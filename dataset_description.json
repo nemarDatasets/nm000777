@@ -1,5 +1,5 @@
 {
-  "Name": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
+  "Name": "Multisession fNIRS-EEG of intact and paretic hand movements after stroke (Medvedeva et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
