@@ -21,7 +21,7 @@ EEG and fNIRS data are provided in the FIF format, which is compatible with the 
 - Recordings converted: 475 of 475 selected (snirf files in the release); subjects: 16; total duration: 23.201 h.
 - fNIRS recording files found by the census, by format: {'snirf': 475}. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'fif': 940, 'edf': 478, 'ipynb': 1, 'xlsx': 1}. They stay available from the source repository.
-- Not converted: EEG recordings (EEG_FIF.zip, EEG_EDF.zip, with ECG and EMG), the FIF copies of the fNIRS recordings (FNIRS_FIF.zip), the event tables events/*_evt.txt, Preprocessing.ipynb and Patients scales.xlsx. They stay available from the source repository.
+- The EEG recordings of EEG_EDF.zip (with ECG and EMG) are included (section 'EEG (added to this copy)'). Not converted: the FIF copies of the EEG and fNIRS recordings (EEG_FIF.zip, FNIRS_FIF.zip), the event tables events/*_evt.txt, Preprocessing.ipynb and Patients scales.xlsx. They stay available from the source repository.
 - Tasks (BIDS task labels): left, right.
 - Device (census): NIRx.
 - Wavelengths (census, nm): 760; 850.
@@ -62,6 +62,14 @@ EEG and fNIRS data are provided in the FIF format, which is compatible with the 
 ## Known gaps
 
 - the SNIRF stim groups of the release hold a placeholder list (24 identical code-32 events); they are kept in the SNIRF files as released, events.tsv holds the release's events/*_evt.txt events.
+
+## EEG (added to this copy)
+
+- The release file EEG_EDF.zip holds one EEG recording per fNIRS run, named like the fNIRS files. The 466 recordings that have an fNIRS run in this copy (16 subjects) were added under sub-*/ses-*/eeg/ with the subject, session, task and run labels of the fNIRS files. Total duration 21.34 h; sampling rate 500.0 Hz. Not added: 12 EEG files without an fNIRS run in this copy (they stay in the source release).
+- The EDF data records are the release's bytes (checked for all 466 files); only the EDF header was anonymised (patient and recording fields 'X', start date by the convention of this copy). EEG_FIF.zip holds the same runs in FIF and is not added.
+- Channels (counts over all recordings): {'ecg': 466, 'eeg': 3728, 'emg': 932}. EKG is typed ECG and the hand-muscle channels (LH, RH, left EDC, right EDC) EMG, following the release README ('EEG signals ... accompanied by ECG and EMG recordings'); the electrode set differs between subjects as in the release. Units: microvolts as stated in the EDF headers (MNE reads volts). Median absolute EEG value per recording 0.25-111.592 microvolts; median absolute deviation from the channel median 0.0-112.44 microvolts; median sample-to-sample change 0.0-22.999 microvolts (first 60 s).
+- Events: the EDF+ annotations of each file (flash_l, flash_r: side of the flashing cue, as in the fNIRS events; BAD_ACQ_SKIP: acquisition gap marked by the release's export), one events.tsv row per annotation. Sync with the fNIRS run (flash_l/flash_r onsets against the fNIRS events.tsv, one constant offset per run, tolerance 0.1 s or 1.5 fNIRS samples, whichever is larger): 466 shared.  Per-run numbers are in code/modalities/eeg_report.json.
+- PowerLineFrequency: from the EEG spectrum of each recording (n/a where neither 50 nor 60 Hz stands out); EEGReference: not stated in the release (n/a).
 
 ## Source data, code and quality checks (version 1.0.2)
 

@@ -1,0 +1,14 @@
+onset	duration	trial_type	value	sample
+30.408	0.0	flash_r	3	15204
+41.592	0.0	flash_l	2	20796
+52.776	0.0	flash_l	2	26388
+63.962	0.0	flash_r	3	31981
+75.146	0.0	flash_l	2	37573
+86.332	0.0	flash_r	3	43166
+97.516	0.0	flash_l	2	48758
+108.702	0.0	flash_r	3	54351
+119.886	0.0	flash_r	3	59943
+131.072	0.0	flash_l	2	65536
+142.256	0.0	flash_r	3	71128
+153.442	0.0	flash_l	2	76721
+172.216	0.784	BAD_ACQ_SKIP	1	86108

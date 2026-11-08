@@ -1,0 +1,12 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+FCC3	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+FCC4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+CCP3	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+CCP4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+FCC5	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+A1	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+FCC6	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+A2	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+RH	EMG	µV	0.0	250.0	hand extensor EMG (release README: EEG accompanied by ECG and EMG)	500.0	good	n/a
+LH	EMG	µV	0.0	250.0	hand extensor EMG (release README: EEG accompanied by ECG and EMG)	500.0	good	n/a
+EKG	ECG	µV	0.0	250.0	ECG	500.0	good	n/a
