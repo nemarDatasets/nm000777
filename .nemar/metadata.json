@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG of intact and paretic hand movements after stroke (Medvedeva et al. 2026)",
-  "description": "A multisession dataset of simultaneous fNIRS and EEG recordings from 16 stroke patients performing or attempting hand movements with the intact and the paretic hand during rehabilitation. Recordings span up to six rehabilitation sessions, with left- and right-hand tasks cued by lateralized visual flashes. The dataset includes NIRx fNIRS data (760 and 850 nm, SNIRF) and EEG with ECG and EMG channels (EDF), and is intended to study post-stroke motor recovery.",
-  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm and stored as optical density in SNIRF. EEG was recorded at 500 Hz with ECG and hand-muscle EMG channels. Participants performed left- or right-hand movement tasks cued by lateralized visual flashes (flash_l and flash_r) across rehabilitation sessions 1-6.",
+  "description": "Multisession simultaneous fNIRS and EEG recordings from 16 stroke patients performing cued hand movements with the intact and paretic hand across up to six rehabilitation sessions. The dataset includes continuous-wave fNIRS (NIRx, 760/850 nm, SNIRF) and EEG with ECG and EMG (EDF), together with event markers for left and right visual cues. It supports research on post-stroke motor recovery and multimodal neuroimaging analysis.",
+  "methods_description": "fNIRS was recorded with a NIRx continuous-wave system at 760 and 850 nm, and EEG was recorded at 500 Hz with additional ECG and EMG channels. Participants performed left- or right-hand movements cued by a flashing visual stimulus on the target side, across rehabilitation sessions 1-6 and multiple runs per session.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,9 +53,7 @@
       "term": "hand movement"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "term": "multimodal"
     }
   ],
   "related_identifiers": [
@@ -103,5 +101,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "9ff966114b1af9dbf042682bca90970c6fa42f5d159aeed3e34e1d716fee9a6c"
+  "source_hash": "76664b1a17c96695b27f279d46c260c6ae82afb8763799fe5b525488619b4e72"
 }
