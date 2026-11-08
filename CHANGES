@@ -1,3 +1,5 @@
+1.0.3
+  - README Known issues: the source SNIRF probe stores detectors D19, D20 and D21 at positions that make 9 of the 70 source-detector channels 64-137 mm long (S24-D19 64.3 mm, S14-D19 78.6 mm, S20-D19 95.0 mm, S21-D20 93.1 mm, S23-D20 102.0 mm, S4-D20 131.8 mm, S22-D20 132.5 mm, S21-D21 94.7 mm, S20-D21 136.6 mm; the other 61 channels measure 29.9-41.1 mm, every session the same). The positions, the signals and the channels.tsv status are kept as released (fix1108 lane, Bruno 8 Nov 2026); a curated relabelling of D19-D21 is listed for a decision, not applied. Signal data unchanged (byte-identical SNIRF files).
 1.0.2
   - sourcedata/figshare_28904942/ unchanged (7 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.

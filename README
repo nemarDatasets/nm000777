@@ -44,6 +44,10 @@ EEG and fNIRS data are provided in the FIF format, which is compatible with the 
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: dataTimeSeries stored channel x time in the source is written time x channel (SNIRF layout); values unchanged; events.tsv from the release files events/<recording>_evt.txt (rows: sample index, 0, code; onset = sample / sampling rate); code 1 = flash_l and 2 = flash_r as labelled by the release FIF annotations (checked on 6 recordings: 72/72 labels agree, onsets within 1e-5 s). The SNIRF stim groups (a placeholder list of 24 identical code-32 events, mostly after the end of the recording) are kept in the SNIRF files as released; measurementList dataType of 140 channels set to 99999/dOD (release README.txt: 'The fNIRS signal comprises optical density data recorded at wavelengths of 760 nm and 850 nm' (the SNIRF files store dataType 1, dataTypeLabel raw-DC)); values unchanged.
 
+## Known issues
+
+- Optode positions of detectors D19, D20 and D21 in the source SNIRF probe are not plausible for the channels that use them (positions kept as released): with the stored positions 9 of the 70 source-detector channels measure 64-137 mm, namely S24-D19 64.3 mm, S14-D19 78.6 mm, S20-D19 95.0 mm, S21-D20 93.1 mm, S23-D20 102.0 mm, S4-D20 131.8 mm, S22-D20 132.5 mm, S21-D21 94.7 mm and S20-D21 136.6 mm, while the other 61 channels measure 29.9-41.1 mm. All sessions store the same positions. The signals of these 9 channels are kept and their channels.tsv status is unchanged; do not use the positions of D19-D21 (or distances derived from them) for localisation or distance-based processing.
+
 ## Optode positions
 
 - Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source SNIRF probe, on a template head with 10-5 landmarks (probe landmarkPos3D); the frame is not named in the source, positions were not digitised per subject
