@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG of intact and paretic hand movements after stroke (Medvedeva et al. 2026)",
-  "description": "Multisession fNIRS-EEG recordings from 16 stroke patients performing cued movements with the intact and paretic hand across up to six rehabilitation sessions. Visual flash cues indicate the target hand (left or right). NIRx optical density data at 760 and 850 nm are provided as SNIRF, converted to BIDS-NIRS from the original figshare release. The dataset supports research on post-stroke motor recovery and multimodal neuroimaging.",
-  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm, simultaneously with EEG, ECG and EMG, during cued left- or right-hand movement tasks across six rehabilitation sessions. Visual flashes on the left or right side served as the movement cue (target side) or non-target stimulus. Events come from the release event tables.",
+  "description": "A multisession dataset of simultaneous fNIRS and EEG recordings from 16 stroke patients performing or attempting hand movements with the intact and the paretic hand during rehabilitation. Recordings span up to six rehabilitation sessions, with left- and right-hand tasks cued by lateralized visual flashes. The dataset includes NIRx fNIRS data (760 and 850 nm, SNIRF) and EEG with ECG and EMG channels (EDF), and is intended to study post-stroke motor recovery.",
+  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm and stored as optical density in SNIRF. EEG was recorded at 500 Hz with ECG and hand-muscle EMG channels. Participants performed left- or right-hand movement tasks cued by lateralized visual flashes (flash_l and flash_r) across rehabilitation sessions 1-6.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,6 +51,11 @@
     },
     {
       "term": "hand movement"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     }
   ],
   "related_identifiers": [
@@ -76,14 +81,16 @@
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
+    "eeg",
     "nirs"
   ],
   "sizes": [
-    "10.53 GB (483 files)"
+    "11.32 GB (949 files)"
   ],
   "formats": [
+    ".edf",
     ".ipynb",
     ".json",
     ".md",
@@ -96,5 +103,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "ea65eb64c4ee2e8567e812d8e9d23bf7e7a8159b2d2af9ffcac82619c69632db"
+  "source_hash": "9ff966114b1af9dbf042682bca90970c6fa42f5d159aeed3e34e1d716fee9a6c"
 }
