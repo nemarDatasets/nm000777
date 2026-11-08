@@ -1,3 +1,10 @@
+1.0.5
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 503a5ec31a84; MATCH.md: fact by fact, deposit value, data descriptor value, verdict, quote, source/page) and the README section "Paper and verification".
+  - No copy of the data descriptor added: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - *_nirs.json: ManufacturersModelName added to 475 sidecar files (descriptive fields stated by the data descriptor); no value from the data changed.
+  - README Known issues: 1 disagreement(s) between the data descriptor and the data recorded; the data were kept.
+
 1.0.4
   - Added EEG: 466 EDF recordings (16 subjects, one per fNIRS run, with ECG and hand EMG) under sub-*/ses-*/eeg/, copied from EEG_EDF.zip with anonymised EDF headers; events from the EDF+ annotations; code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.3
