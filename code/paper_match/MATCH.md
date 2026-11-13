@@ -2,7 +2,7 @@
 
 - Data descriptor: Alexandra Medvedeva (first author) (2026). Multisession fNIRS-EEG data of Post-Stroke Motor Recovery. Recordings During Intact and Paretic Hand Movements. Scientific Data. https://doi.org/10.1038/s41597-026-06803-5
 - Association: confirmed (data statement: Scientific Data descriptor of figshare 28904942 / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.28904942 and https://doi.org/10 [...]; N: 16 patients with upper-limb hemiparesis after stroke / deposit Current exact main: 16 subjects; nirs475, eeg466; device: NIRSport 16x16 + NIRSport 8x8, 24 sources, 24 detectors, 70 functional channels, 13.56 Hz, 760/850 nm / deposit Current NIRS metadata: {"Manufacturer": [...]; task: paretic and intact hand movements, multiple sessions / deposit Current tasks {"right": 238, "left": 237}; authors: Medvedeva et al., Scientific Data 2026 / deposit Authors Medvedeva, Syrov, Yakovlev, Alieva, Berkmush-Antipova, Ivanova, Kaplan).
-- Match made by the facts lane against commit 503a5ec31a840603c19581adbafc9966032fb77a; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 503a5ec31a84 of this dataset.
 - Licence of the copy used: creativecommons.org/licenses/by-nc-nd/4.0/ (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
