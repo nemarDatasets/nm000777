@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Multisession fNIRS-EEG of intact and paretic hand movements after stroke (Medvedeva et al. 2026)",
-  "description": "Multisession simultaneous fNIRS and EEG recordings from 16 stroke patients performing cued hand movements with the intact and paretic hand over up to six rehabilitation sessions. Visual flash cues indicated the target hand (left or right), and recordings include continuous-wave fNIRS (760/850 nm, NIRx) in SNIRF format together with EEG, ECG and EMG in EDF format. The dataset supports research on post-stroke motor recovery and multimodal neuroimaging.",
-  "methods_description": "fNIRS was recorded with a NIRx continuous-wave system at 760 and 850 nm, stored as optical density in SNIRF files. EEG (500 Hz) with ECG and EMG was recorded simultaneously. Participants performed left or right hand movements cued by flashing visual stimuli across rehabilitation sessions 1-6.",
+  "title": "fNIRS, EEG, ECG, EMG and motion during intact and paretic hand movements in stroke patients (Medvedeva et al. 2026)",
+  "description": "A multisession dataset of simultaneous fNIRS and EEG recordings, with ECG, EMG and motion signals, from 16 stroke patients performing cued movements with the intact and paretic hand across six rehabilitation sessions. Recordings were made with a NIRx system (760 and 850 nm) and are provided in BIDS-NIRS (SNIRF) format with the EEG added as EDF. The dataset supports research on post-stroke motor recovery and on multimodal brain-signal analysis.",
+  "methods_description": "fNIRS was recorded with a NIRx device at 760 and 850 nm, with optical density data stored in SNIRF. EEG was recorded at 500 Hz together with ECG and EMG. Participants responded to a visual flash cue by moving the target hand, left or right, across six rehabilitation sessions. Events come from the release event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,7 +53,9 @@
       "term": "hand movement"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     }
   ],
   "related_identifiers": [
@@ -76,6 +78,12 @@
       "identifier": "https://nemar.org/dataset/nm000777",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Ministry of Education and Science of the Russian Federation",
+      "award_number": "FZWM-2024-0013"
     }
   ],
   "resource_type_general": "Dataset",
@@ -101,11 +109,5 @@
     ".xlsx",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Ministry of Education and Science of the Russian Federation",
-      "award_number": "FZWM-2024-0013"
-    }
-  ],
-  "source_hash": "7b62919d4d4c16d297684174eadcfb79cecebfa6dee37fbeadd9564159b0356b"
+  "source_hash": "f2b1d7b9efd4a7451cd2d4d15a0774031ca39f0d46adcc5566f127f0c38fb42c"
 }
