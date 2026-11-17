@@ -1,3 +1,6 @@
+1.0.10
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.9
   - Name changed to "fNIRS, EEG, ECG, EMG and motion during intact and paretic hand movements in stroke patients (Medvedeva et al. 2026)" (was "Multisession fNIRS-EEG of intact and paretic hand movements after stroke (Medvedeva et al. 2026)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
