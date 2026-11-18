@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, ECG, EMG and motion during intact and paretic hand movements in stroke patients (Medvedeva et al. 2026)",
-  "description": "Multisession fNIRS and EEG recordings, with simultaneous ECG and EMG, from 16 post-stroke patients performing visually cued movements of the intact and paretic hand across up to six rehabilitation sessions. fNIRS data were recorded with a NIRx system at 760 and 850 nm, and EEG at 500 Hz. This copy is a BIDS 1.10 conversion (SNIRF and EDF) of the public figshare release, with events derived from the release event tables.",
-  "methods_description": "fNIRS (NIRx, 760/850 nm wavelengths, optical density) and 500 Hz EEG with ECG and EMG channels were recorded while patients moved the left or right hand in response to lateralized visual flash cues, across rehabilitation sessions 1-6. Optode positions are given on a template head.",
+  "description": "Multisession fNIRS and EEG recordings, with simultaneous ECG and EMG, from 16 stroke patients across up to six rehabilitation sessions. Participants performed cued movements with the intact and paretic hands, guided by lateralized visual flash stimuli. The data support research on post-stroke motor recovery and multimodal brain-activity analysis. This copy is converted to BIDS, with fNIRS in SNIRF format and EEG in EDF format.",
+  "methods_description": "fNIRS was recorded with a NIRx device at 760 and 850 nm and stored as optical density in SNIRF files. EEG at 500 Hz, with ECG and hand-muscle EMG, was stored in EDF. Patients responded to left or right flashing visual cues by moving the target hand. Runs were organized by target hand (left or right) and by rehabilitation session 1-6.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,20 +42,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
       "term": "motor recovery"
     },
     {
       "term": "hand movement"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Rehabilitation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+      "term": "rehabilitation"
     }
   ],
   "related_identifiers": [
@@ -109,5 +107,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "340a124a2312e8d179f1b7557b4cdb4d7212ca1e7e688a4fc632a76a271f9fc1"
+  "source_hash": "78825b88c2db113a7928c9032826dcb701528d8399d6164d9d3744573c0d39cc"
 }
