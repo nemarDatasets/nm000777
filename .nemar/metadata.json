@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, ECG, EMG and motion during intact and paretic hand movements in stroke patients (Medvedeva et al. 2026)",
-  "description": "Multisession fNIRS and EEG recordings, with simultaneous ECG and EMG, from 16 stroke patients across up to six rehabilitation sessions. Participants performed cued movements with the intact and paretic hands, guided by lateralized visual flash stimuli. The data support research on post-stroke motor recovery and multimodal brain-activity analysis. This copy is converted to BIDS, with fNIRS in SNIRF format and EEG in EDF format.",
-  "methods_description": "fNIRS was recorded with a NIRx device at 760 and 850 nm and stored as optical density in SNIRF files. EEG at 500 Hz, with ECG and hand-muscle EMG, was stored in EDF. Patients responded to left or right flashing visual cues by moving the target hand. Runs were organized by target hand (left or right) and by rehabilitation session 1-6.",
+  "description": "Multisession fNIRS and EEG recordings, with ECG, EMG and motion channels, from 16 stroke patients during cued movements of the intact and paretic hands across up to six rehabilitation sessions. The release contains 475 fNIRS runs (NIRx, 760/850 nm, SNIRF) and 466 matching EEG recordings (EDF), with visual-cue event tables for left- and right-hand tasks. It is a BIDS-NIRS conversion of a public figshare release and supports research on post-stroke motor recovery and multimodal brain imaging.",
+  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm and stored as optical density in SNIRF. EEG was recorded at 500 Hz together with ECG and hand-muscle EMG. Patients performed left- or right-hand movements cued by a flashing visual stimulus on the target side, over rehabilitation sessions 1-6.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -107,5 +107,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "78825b88c2db113a7928c9032826dcb701528d8399d6164d9d3744573c0d39cc"
+  "source_hash": "ae3c59b28848a585b466d62bb354a7c9404b4080f4c3dbdaef54ce76077e48f2"
 }
