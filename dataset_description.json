@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, EEG, ECG, EMG and motion during intact and paretic hand movements in stroke patients (Medvedeva et al. 2026)",
+  "Name": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
