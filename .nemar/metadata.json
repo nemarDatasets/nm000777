@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS, EEG, ECG, EMG and motion during intact and paretic hand movements in stroke patients (Medvedeva et al. 2026)",
-  "description": "Multisession fNIRS and EEG recordings, with ECG, EMG and motion channels, from 16 stroke patients during cued movements of the intact and paretic hands across up to six rehabilitation sessions. The release contains 475 fNIRS runs (NIRx, 760/850 nm, SNIRF) and 466 matching EEG recordings (EDF), with visual-cue event tables for left- and right-hand tasks. It is a BIDS-NIRS conversion of a public figshare release and supports research on post-stroke motor recovery and multimodal brain imaging.",
-  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm and stored as optical density in SNIRF. EEG was recorded at 500 Hz together with ECG and hand-muscle EMG. Patients performed left- or right-hand movements cued by a flashing visual stimulus on the target side, over rehabilitation sessions 1-6.",
+  "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
+  "description": "Multisession fNIRS and EEG recordings (with ECG, EMG and motion channels) from 16 stroke patients across up to six rehabilitation sessions. Participants performed cued movements with the intact and paretic hand, guided by lateralized flashing visual stimuli. The data are provided in BIDS-NIRS (SNIRF) format with accompanying EEG in EDF, supporting studies of post-stroke motor recovery.",
+  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm, with optical density signals and 22 detectors in the deposit. EEG was recorded at 500 Hz together with ECG and hand-muscle EMG. Visual flash cues (left or right) indicated the target hand for movement, and the task label denotes the target hand. Sessions correspond to rehabilitation days 1-6.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,9 +42,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "Electromyography",
+      "term": "Stroke Rehabilitation",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071939"
     },
     {
       "term": "motor recovery"
@@ -53,7 +53,7 @@
       "term": "hand movement"
     },
     {
-      "term": "rehabilitation"
+      "term": "paretic limb"
     }
   ],
   "related_identifiers": [
@@ -105,7 +105,8 @@
     ".tsv",
     ".txt",
     ".xlsx",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "ae3c59b28848a585b466d62bb354a7c9404b4080f4c3dbdaef54ce76077e48f2"
+  "source_hash": "c7e376912a7ec37598cd069f1b8659157246f8855b4c59d26a19dd697cc0c6e4"
 }
