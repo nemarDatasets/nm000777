@@ -3,7 +3,9 @@
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--026--06803--5-blue)](https://doi.org/10.1038/s41597-026-06803-5)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds optical density, not measured light intensities. The values are those of the release, unchanged.
+- The repository record (doi:10.6084/m9.figshare.28904942) says: "The fNIRS signal comprises optical density data recorded at wavelengths of 760 nm and 850 nm."
 ## Original description (repository metadata, shortened)
 
 EEG and fNIRS data are provided in the FIF format, which is compatible with the MNE-Python library (Gramfort et al., 2013). In addition, EEG recordings are also available in EDF format, and fNIRS recordings in .snirf format. The fNIRS .snirf files are accompanied by event files as .txt tables, [...]

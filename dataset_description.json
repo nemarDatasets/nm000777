@@ -1,7 +1,7 @@
 {
   "Name": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Medvedeva, Aleksandra",
@@ -17,6 +17,10 @@
     "https://doi.org/10.1038/s41597-026-06803-5"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds optical density and no measured light intensities; this copy converts the released values unchanged. The repository record (doi:10.6084/m9.figshare.28904942) says: \"The fNIRS signal comprises optical density data recorded at wavelengths of 760 nm and 850 nm.\""
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "18807f8159",
@@ -45,5 +49,5 @@
   "Funding": [
     "Ministry of Education and Science of the Russian Federation, FZWM-2024-0013"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
