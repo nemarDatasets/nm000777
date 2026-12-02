@@ -36,12 +36,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.28904942",
+      "DOI": "10.6084/m9.figshare.28904942",
       "URL": "https://doi.org/10.6084/m9.figshare.28904942"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-026-06803-5).",
-  "DatasetVersion": "1.0.15",
+  "DatasetVersion": "1.0.16",
   "EthicsApprovals": [
     "The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology (protocol № 10 dated May 18, 2023).",
     "(protocol № 10 dated May 18, 2023)"
@@ -49,5 +49,5 @@
   "Funding": [
     "Ministry of Education and Science of the Russian Federation, FZWM-2024-0013"
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }
