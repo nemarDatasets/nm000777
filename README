@@ -19,6 +19,8 @@ Medvedeva, Aleksandra, Syrov, Nikolay, Yakovlev, Lev, Alieva, Yana, Berkmush-Ant
 
 ## Source
 
+- Note on clinical acquisition dates and omitted source archives: all EDF header start dates in `sub-*/ses-*/eeg/*.edf` are set to the standard EDF+ anonymized sentinel (`01.01.85`, with `patient`=`X X X X` and `recording`=`Startdate X X X X`), and all SNIRF `MeasurementDate` tags in `sub-*/ses-*/nirs/*.snirf` are coarsened to year-only (`2024-01-01`), so no day- or month-level clinical acquisition dates are retained. The four redundant original ZIP archives (`EEG_EDF.zip`, `EEG_FIF.zip`, `FNIRS_FIF.zip`, `FNIRS_SNIRF.zip`) and `Patients scales.xlsx` are omitted from `sourcedata/figshare_28904942/` and remain available from the upstream CC-BY-4.0 Figshare release (https://doi.org/10.6084/m9.figshare.28904942).
+
 - Repository: figshare (figshare:28904942)
 - Dataset DOI: https://doi.org/10.6084/m9.figshare.28904942
 - URL: https://doi.org/10.6084/m9.figshare.28904942
@@ -28,9 +30,9 @@ Medvedeva, Aleksandra, Syrov, Nikolay, Yakovlev, Lev, Alieva, Yana, Berkmush-Ant
 - Associated paper: doi:10.1038/s41597-026-06803-5 (Multisession fNIRS-EEG data of Post-Stroke Motor Recovery. Recordings During Intact and Paretic Hand Movements) [dataset config (reviewed)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology (protocol № 10 dated May 18, 2023).; (protocol № 10 dated May 18, 2023).
 
 
@@ -95,7 +97,7 @@ Medvedeva, Aleksandra, Syrov, Nikolay, Yakovlev, Lev, Alieva, Yana, Berkmush-Ant
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_28904942/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_28904942/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 8 outlier recordings.

@@ -1,3 +1,13 @@
+1.0.17 2026-12-02
+  - Standardized all EDF header start dates to EDF+ anonymized sentinel 01.01.85 and coarsened all SNIRF MeasurementDate tags to year-only (2024-01-01); signal data unchanged.
+  - Omitted the four redundant original ZIP archives (EEG_EDF.zip, EEG_FIF.zip, FNIRS_FIF.zip, FNIRS_SNIRF.zip) and Patients scales.xlsx from sourcedata/.
+  - removed 1 auxiliary document/image/debris file(s).
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - updated sourcedata provenance note in README.
+  - updated wording in sourcedata/README.
+  - updated sourcedata provenance note in sourcedata/README.
+  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+
 1.0.16 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
