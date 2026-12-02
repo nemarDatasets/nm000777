@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "Multisession simultaneous fNIRS and EEG recordings, with ECG, EMG and motion data, from 16 post-stroke patients performing movements with the intact and the paretic hand across up to six rehabilitation sessions. The recordings were made with a NIRx system (760 and 850 nm) and are provided as optical density data in BIDS-NIRS (SNIRF) alongside EEG. The dataset supports study of motor recovery and of cortical hemodynamic and electrophysiological activity after stroke.",
-  "methods_description": "fNIRS was recorded with a NIRx device at 760 and 850 nm, with optical density data stored in SNIRF files. EEG was recorded at 500 Hz together with ECG and EMG. Patients performed left- or right-hand movements cued by lateralized flashing visual stimuli over rehabilitation sessions 1-6. Events were derived from the release event tables.",
+  "description": "Multisession simultaneous fNIRS and EEG recordings (with ECG, EMG and motion data) from 16 post-stroke patients performing movements with the intact and the paretic hand, collected to track motor recovery across sessions. This NEMAR copy converts the public figshare release to BIDS 1.10 (SNIRF for fNIRS, EEG added). The fNIRS data are optical density at 760 and 850 nm recorded with NIRx NIRSport systems.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 + 8x8 devices at about 13.56 Hz, using wavelengths of 760 and 850 nm, together with EEG, ECG and EMG during left- and right-hand movement tasks in stroke patients across multiple sessions. The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -45,15 +45,13 @@
       "term": "motor recovery"
     },
     {
-      "term": "paretic hand movement"
+      "term": "hand movement"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "term": "paretic hand"
     },
     {
-      "term": "rehabilitation"
+      "term": "optical density"
     }
   ],
   "related_identifiers": [
@@ -98,7 +96,6 @@
     ".ipynb",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -108,5 +105,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "3b65838ddcb5652de9b3b77bd0036632b31b94fe3d2fa4f3f02ca7c878570917"
+  "source_hash": "f3ecd71dce833836b39e64428a6c5874552619ce11fac2c211ca2c119bb798ae"
 }
