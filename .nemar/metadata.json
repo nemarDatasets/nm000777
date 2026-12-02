@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "Multisession simultaneous fNIRS and EEG recordings (with ECG, EMG and motion data) from 16 post-stroke patients performing movements with the intact and the paretic hand, collected to track motor recovery across sessions. This NEMAR copy converts the public figshare release to BIDS 1.10 (SNIRF for fNIRS, EEG added). The fNIRS data are optical density at 760 and 850 nm recorded with NIRx NIRSport systems.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 + 8x8 devices at about 13.56 Hz, using wavelengths of 760 and 850 nm, together with EEG, ECG and EMG during left- and right-hand movement tasks in stroke patients across multiple sessions. The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology.",
+  "description": "A multisession dataset of simultaneous fNIRS and EEG recordings, with ECG, EMG and motion data, from 16 post-stroke patients performing intact-hand and paretic-hand movements across recovery sessions. fNIRS data (760 and 850 nm optical density, NIRx NIRSport) are provided in SNIRF format, and EEG is provided in EDF. This BIDS-NIRS conversion of the public figshare release supports research on motor recovery and neurorehabilitation after stroke.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport systems (16x16 and 8x8) at about 13.56 Hz at 760 and 850 nm, with simultaneous EEG, ECG and EMG. Patients performed left- and right-hand movement tasks across multiple sessions. The signals are stored as optical density.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -48,10 +48,7 @@
       "term": "hand movement"
     },
     {
-      "term": "paretic hand"
-    },
-    {
-      "term": "optical density"
+      "term": "neurorehabilitation"
     }
   ],
   "related_identifiers": [
@@ -101,9 +98,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".xlsx",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "f3ecd71dce833836b39e64428a6c5874552619ce11fac2c211ca2c119bb798ae"
+  "source_hash": "d0ea240a55e064fb59be7f91bdbf8ccce55250c34a0eb2a996f41cbc92759321"
 }
