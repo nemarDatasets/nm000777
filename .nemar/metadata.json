@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "A multisession dataset of simultaneous fNIRS and EEG recordings, with ECG, EMG and motion data, from 16 post-stroke patients performing intact-hand and paretic-hand movements across recovery sessions. fNIRS data (760 and 850 nm optical density, NIRx NIRSport) are provided in SNIRF format, and EEG is provided in EDF. This BIDS-NIRS conversion of the public figshare release supports research on motor recovery and neurorehabilitation after stroke.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport systems (16x16 and 8x8) at about 13.56 Hz at 760 and 850 nm, with simultaneous EEG, ECG and EMG. Patients performed left- and right-hand movement tasks across multiple sessions. The signals are stored as optical density.",
+  "description": "Multisession simultaneous fNIRS and EEG recordings (with ECG, EMG and motion data) from 16 post-stroke patients performing intact-hand and paretic-hand movements across recovery sessions. The data are provided as SNIRF fNIRS recordings of optical density at 760 and 850 nm, together with EEG in EDF format, organized in BIDS. The dataset supports research on motor recovery and brain activity after stroke.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport (16x16 and 8x8) systems at about 13.56 Hz using wavelengths of 760 and 850 nm. EEG, ECG and EMG were recorded simultaneously during left- and right-hand movement tasks across multiple sessions. Event timings were derived from event tables labelling flash_l and flash_r.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -48,7 +48,10 @@
       "term": "hand movement"
     },
     {
-      "term": "neurorehabilitation"
+      "term": "paretic hand"
+    },
+    {
+      "term": "multisession"
     }
   ],
   "related_identifiers": [
@@ -86,7 +89,7 @@
     "nirs"
   ],
   "sizes": [
-    "11.32 GB (949 files)"
+    "16.78 GB (1505 files)"
   ],
   "formats": [
     ".edf",
@@ -100,5 +103,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d0ea240a55e064fb59be7f91bdbf8ccce55250c34a0eb2a996f41cbc92759321"
+  "source_hash": "aea9659165b5c5a7d483d8aaf4bfe535e890281879a0072f955d743f595fb839"
 }
