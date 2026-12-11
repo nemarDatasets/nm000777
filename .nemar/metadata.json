@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "Multisession simultaneous fNIRS and EEG recordings (with ECG, EMG and motion data) from 16 post-stroke patients performing intact-hand and paretic-hand movements across recovery sessions. The data are provided as SNIRF fNIRS recordings of optical density at 760 and 850 nm, together with EEG in EDF format, organized in BIDS. The dataset supports research on motor recovery and brain activity after stroke.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport (16x16 and 8x8) systems at about 13.56 Hz using wavelengths of 760 and 850 nm. EEG, ECG and EMG were recorded simultaneously during left- and right-hand movement tasks across multiple sessions. Event timings were derived from event tables labelling flash_l and flash_r.",
+  "description": "A multisession fNIRS-EEG dataset of post-stroke motor recovery, recorded from 16 stroke patients during movements of the intact and paretic hand. It includes fNIRS optical density data at 760 and 850 nm (SNIRF) and EEG with ECG and EMG (EDF), organized in BIDS 1.10 across 475 recordings totaling about 23 hours. The data support research on neurovascular correlates of motor recovery and on rehabilitation brain-computer interfaces.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport 16x16 + 8x8 system at about 13.56 Hz, at wavelengths of 760 and 850 nm, simultaneously with EEG, ECG, and EMG. Stroke patients performed left- and right-hand movement tasks across multiple sessions, and the paretic side was recorded as the participant group.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,13 +42,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
+      "term": "Stroke Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071939"
+    },
+    {
       "term": "motor recovery"
     },
     {
       "term": "hand movement"
-    },
-    {
-      "term": "paretic hand"
     },
     {
       "term": "multisession"
@@ -93,6 +95,7 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".ipynb",
     ".json",
     ".md",
@@ -103,5 +106,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "aea9659165b5c5a7d483d8aaf4bfe535e890281879a0072f955d743f595fb839"
+  "source_hash": "16cb21793ecb550b32cf81e5624a45962b64ddc766ba7daa7f92883e0da57a4f"
 }
