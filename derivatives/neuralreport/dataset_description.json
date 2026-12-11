@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}
