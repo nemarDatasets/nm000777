@@ -37,7 +37,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.28904942",
-      "URL": "https://doi.org/10.6084/m9.figshare.28904942"
+      "URL": "https://doi.org/10.6084/m9.figshare.28904942",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-026-06803-5).",

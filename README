@@ -15,7 +15,7 @@ EEG and fNIRS data are provided in the FIF format, which is compatible with the 
 
 ## Citation and contact
 
-Medvedeva, Aleksandra, Syrov, Nikolay, Yakovlev, Lev, Alieva, Yana, Berkmush-Antipova, Artemiy, Ivanova, Galina, Kaplan, Alexander. "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements". https://doi.org/10.6084/m9.figshare.28904942. This deposit is a signal-identical BIDS conversion of that release.
+Medvedeva, Aleksandra, Syrov, Nikolay, Yakovlev, Lev, Alieva, Yana, Berkmush-Antipova, Artemiy, Ivanova, Galina, Kaplan, Alexander. "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements". https://doi.org/10.6084/m9.figshare.28904942. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -38,7 +38,7 @@ Medvedeva, Aleksandra, Syrov, Nikolay, Yakovlev, Lev, Alieva, Yana, Berkmush-Ant
 
 ## At a glance
 
-- 16 participant(s); 475 SNIRF recording(s); task(s): left, right; device (sidecar): NIRx Medizintechnik GmbH NIRSport 16x16 + NIRSport 8x8; sampling 13.5634 Hz (conversion is signal-identical; details in Conversion below).
+- 16 participant(s); 475 SNIRF recording(s); task(s): left, right; device (sidecar): NIRx Medizintechnik GmbH NIRSport 16x16 + NIRSport 8x8; sampling 13.5634 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
