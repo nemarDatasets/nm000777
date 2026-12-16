@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "Multisession simultaneous fNIRS and EEG recordings, with ECG, EMG and motion data, from 16 stroke patients performing intact-hand and paretic-hand movements during post-stroke motor recovery. The dataset is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with 475 fNIRS recordings (optical density at 760 and 850 nm) and accompanying EEG recordings. It supports research on neurovascular and electrophysiological markers of motor recovery after stroke.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems at about 13.56 Hz (wavelengths 760 and 850 nm), alongside EEG, ECG and EMG, during left- and right-hand movement tasks over multiple sessions. The fNIRS signal is stored as optical density. Signals were converted to BIDS without filtering, resampling or rescaling.",
+  "description": "Multisession simultaneous fNIRS and EEG recordings (with ECG, EMG and motion data) from 16 post-stroke patients performing movements of the intact and paretic hand across recovery sessions. The data are provided as optical density at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) with accompanying EEG in EDF format. The dataset supports study of motor recovery and cortical activation after stroke.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems at about 13.56 Hz at wavelengths of 760 and 850 nm, together with EEG, ECG and EMG during left and right hand movement tasks across multiple sessions. Event markers (flash_l, flash_r) come from the release event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -45,10 +45,10 @@
       "term": "motor recovery"
     },
     {
-      "term": "paretic hand movement"
+      "term": "hand movement"
     },
     {
-      "term": "multisession"
+      "term": "rehabilitation"
     }
   ],
   "related_identifiers": [
@@ -101,5 +101,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b465c832ceda2f5ba69d5b2cc8d3065ffd0c128013a492873efc7e536d4157ba"
+  "source_hash": "ab37a2ea8bee6f9218c819ae0256db63bf37720b8919b35e5c2569de39bed1eb"
 }
