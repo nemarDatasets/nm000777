@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "Multisession simultaneous fNIRS and EEG recordings (with ECG, EMG and motion data) from 16 post-stroke patients performing movements of the intact and paretic hand across recovery sessions. The data are provided as optical density at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) with accompanying EEG in EDF format. The dataset supports study of motor recovery and cortical activation after stroke.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems at about 13.56 Hz at wavelengths of 760 and 850 nm, together with EEG, ECG and EMG during left and right hand movement tasks across multiple sessions. Event markers (flash_l, flash_r) come from the release event tables.",
+  "description": "A multisession dataset of simultaneous fNIRS and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis, collected over up to six sessions during movement of the intact and paretic hands. The recordings were cued with left/right hand flashes. The BIDS release includes fNIRS optical density data (760 and 850 nm) and 500 Hz EEG/ECG/EMG recordings. The aim is to support research on motor recovery after stroke.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport devices (16x16 and 8x8), giving 70 source-detector pairs at 760 and 850 nm sampled at about 13.56 Hz. EEG (8 channels), ECG and 2 hand-muscle EMG channels were recorded simultaneously at 500 Hz with an MCS NVX-52. Participants performed cued left- or right-hand movement tasks across multiple sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,13 +42,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "motor recovery"
+      "term": "Motor recovery"
     },
     {
-      "term": "hand movement"
+      "term": "Hemiparesis"
     },
     {
-      "term": "rehabilitation"
+      "term": "Hand movement"
+    },
+    {
+      "term": "Rehabilitation"
     }
   ],
   "related_identifiers": [
@@ -101,5 +104,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ab37a2ea8bee6f9218c819ae0256db63bf37720b8919b35e5c2569de39bed1eb"
+  "source_hash": "85e619a13af6e2c02220e9229846e41bd68555b85908b6660efc845956d8b69f"
 }
