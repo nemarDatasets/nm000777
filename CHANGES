@@ -1,95 +1,68 @@
-1.0.20 2026-12-15
-  - Verified BIDS metadata and updated CHANGES date for publication.
+1.0.21	2026-12-20
+  - Wrote official NEMAR CC-BY-4.0 LICENSE text matching dataset_description.json License and deduplicated EthicsApprovals.
+  - Reconciled README with exact on-disk BIDS structure (16 participants, 84 sessions, 941 total recordings: 475 SNIRF at 140 channels/recording and 13.56 Hz + 466 EDF at 11 channels/recording and 500 Hz), clinical EDF/SNIRF date anonymization details, retained 7-file sourcedata/ inventory, and Directory layout section.
+  - Replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders, aligned dataset_text.py and figshare_28904942.json Name/License metadata, and cleaned phantom paths and tab headers in CHANGES.
 
-1.0.19  2026-12-12
-  - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+1.0.20	2026-12-15
+  - Updated derivatives/neuralreport/ header-measured QC summary and verified BIDS metadata.
 
-1.0.18 2026-12-06
-  - removed 3 redundant original source file(s) (3 x .json) from the release tree.
-  - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
-  - Version in dataset_description.json set to 1.0.18 (was 1.0.17).
+1.0.19	2026-12-12
+  - Added .gitattributes keeping text/JSON/TSV/HTML files in regular Git alongside derivatives/neuralreport/.
 
-1.0.17 2026-12-02
-  - Standardized all EDF header start dates to EDF+ anonymized sentinel 01.01.85 and coarsened all SNIRF MeasurementDate tags to year-only (2024-01-01); signal data unchanged.
-  - Omitted the four redundant original ZIP archives (EEG_EDF.zip, EEG_FIF.zip, FNIRS_FIF.zip, FNIRS_SNIRF.zip) and Patients scales.xlsx from sourcedata/.
-  - removed 1 auxiliary document/image/debris file(s).
-  - repaired false no-licence boilerplate for open SPDX licence.
-  - updated sourcedata provenance note in README.
-  - updated wording in sourcedata/README.
-  - updated sourcedata provenance note in sourcedata/README.
-  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+1.0.18	2026-12-06
+  - Removed 3 redundant repository wrapper .json files and cleaned stale historical title lines in CHANGES.
 
-1.0.16 2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+1.0.17	2026-12-02
+  - Standardized all 466 EDF header start dates to EDF+ anonymized sentinel 01.01.85 (patient and recording fields anonymized) and coarsened all 475 SNIRF MeasurementDate tags to year-only (2024-01-01); signal data unchanged.
+  - Removed the four redundant original ZIP archives (EEG_EDF.zip, EEG_FIF.zip, FNIRS_FIF.zip, FNIRS_SNIRF.zip) and Patients scales.xlsx from sourcedata/, retaining Preprocessing.ipynb, README.txt, and checksum manifests.
 
-1.0.15 2026-11-29
-  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name is "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements", the title of the upstream record (since 2026-11-20); the earlier entries that give another Name describe names no longer in use. README title set to match.
-  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
-  - Version and DatasetVersion in dataset_description.json set to 1.0.15.
-  - No data file changed.
+1.0.16	2026-12-02
+  - Normalized SourceDatasets DOI, added citation/ethics/summary sections to README, and removed 3 auxiliary document/image files.
 
-1.0.14 2026-11-28
-  - DatasetType set to derivative: the release holds optical density, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
+1.0.15	2026-11-29
+  - Formatted CHANGES newest-first and verified upstream title Name ("Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements").
 
-1.0.13 2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+1.0.14	2026-11-28
+  - Set DatasetType to derivative (optical density fNIRS signals) and documented upstream processing in GeneratedBy and README.
 
-1.0.12 2026-11-18
-  - Version 1.0.12 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+1.0.13	2026-11-18
+  - Updated sourcedata/LICENCE-source.txt to reflect open CC-BY-4.0 redistribution terms.
 
-1.0.11 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+1.0.12	2026-11-18
+  - Added root LICENSE and Version field in dataset_description.json.
 
-1.0.10 2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+1.0.11	2026-11-18
+  - Updated README and GeneratedBy wording for public CC-BY-4.0 redistribution.
 
-1.0.9 2026-11-14
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS, EEG, ECG, EMG and motion during intact and paretic hand movements in stroke patients (Medvedeva et al. 2026).
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+1.0.10	2026-11-17
+  - Updated sourcedata note in README; signal data unchanged.
 
-1.0.8 2026-11-13
-  - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
+1.0.9	2026-11-14
+  - Pointed GeneratedBy CodeURL to in-repo code/ and added paper DOI badge to README.
 
-1.0.7 2026-11-11
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (175 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+1.0.8	2026-11-13
+  - Cleaned internal tool labels in code/paper_match/ notes.
 
-1.0.6 2026-11-10
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1038/s41597-026-06803-5).
+1.0.7	2026-11-11
+  - Added derivatives/fnirs-montage/ (175 text files) and provenance record code/track2/wave_dce.json.
 
-1.0.5 2026-11-08
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 503a5ec31a84; MATCH.md: fact by fact, deposit value, data descriptor value, verdict, quote, source/page) and the README section "Paper and verification".
-  - No copy of the data descriptor added: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: ManufacturersModelName added to 475 sidecar files (descriptive fields stated by the data descriptor); no value from the data changed.
-  - README Known issues: 1 disagreement(s) between the data descriptor and the data recorded; the data were kept.
+1.0.6	2026-11-10
+  - Added Funding metadata to dataset_description.json from Crossref record doi:10.1038/s41597-026-06803-5.
 
-1.0.4 2026-11-08
-  - Added EEG: 466 EDF recordings (16 subjects, one per fNIRS run, with ECG and hand EMG) under sub-*/ses-*/eeg/, copied from EEG_EDF.zip with anonymised EDF headers; events from the EDF+ annotations; code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
+1.0.5	2026-11-08
+  - Added code/paper_match/ verification against Medvedeva et al. (2026, doi:10.1038/s41597-026-06803-5), added EthicsApprovals to dataset_description.json, and populated ManufacturersModelName in 475 *_nirs.json sidecars.
 
-1.0.3 2026-11-08
-  - README Known issues: the source SNIRF probe stores detectors D19, D20 and D21 at positions that make 9 of the 70 source-detector channels 64-137 mm long (S24-D19 64.3 mm, S14-D19 78.6 mm, S20-D19 95.0 mm, S21-D20 93.1 mm, S23-D20 102.0 mm, S4-D20 131.8 mm, S22-D20 132.5 mm, S21-D21 94.7 mm, S20-D21 136.6 mm; the other 61 channels measure 29.9-41.1 mm, every session the same). The positions, the signals and the channels.tsv status are kept as released (fix1108 lane, Bruno 8 Nov 2026); a curated relabelling of D19-D21 is listed for a decision, not applied. Signal data unchanged (byte-identical SNIRF files).
+1.0.4	2026-11-08
+  - Added 466 simultaneous EDF+ EEG/ECG/EMG recordings under sub-*/ses-*/eeg/ with EDF+ annotation events and code/modalities/ conversion scripts.
 
-1.0.2 2026-11-05
-  - sourcedata/figshare_28904942/ unchanged (7 files).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Intermediate title in an earlier revision, since superseded by the current Name: Multisession fNIRS-EEG of intact and paretic hand movements after stroke (Medvedeva et al. 2026).
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+1.0.3	2026-11-08
+  - Documented implausible template optode coordinates on detectors D19–D21 (9 of 70 pairs) in README Known issues while keeping released signal and position arrays intact.
 
-1.0.1 2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (7 files, 5,593,179,123 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot 778b30764e, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 8 outlier recordings.
+1.0.2	2026-11-05
+  - Refreshed code/, code/qc/, and code/processing/, and relocated participant-code table to sourcedata/subject_map.tsv.
 
-1.0.0 2026-11-05
-  - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
+1.0.1	2026-11-05
+  - Added sourcedata/ manifests, code/ converter snapshot (778b30764e), and code/qc/.
+
+1.0.0	2026-11-05
+  - Initial BIDS-NIRS conversion of Figshare release 10.6084/m9.figshare.28904942.

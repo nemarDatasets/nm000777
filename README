@@ -1,120 +1,79 @@
 # Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements
 
-In short: fNIRS, EEG, ECG, EMG and motion during intact and paretic hand movements in stroke patients (Medvedeva et al. 2026).
-
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--026--06803--5-blue)](https://doi.org/10.1038/s41597-026-06803-5)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-## Dataset type: derivative
-- dataset_description.json says DatasetType "derivative" because the release holds optical density, not measured light intensities. The values are those of the release, unchanged.
-- The repository record (doi:10.6084/m9.figshare.28904942) says: "The fNIRS signal comprises optical density data recorded at wavelengths of 760 nm and 850 nm."
-## Original description (repository metadata, shortened)
+BIDS (`BIDSVersion` `1.10.0`, SNIRF 1.1 + EDF+) conversion of the multimodal post-stroke motor-recovery fNIRS and EEG dataset **"Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements"** from Figshare Version 1 (`10.6084/m9.figshare.28904942`, https://doi.org/10.6084/m9.figshare.28904942) and its *Scientific Data* descriptor (Medvedeva et al., 2026, https://doi.org/10.1038/s41597-026-06803-5).
 
-EEG and fNIRS data are provided in the FIF format, which is compatible with the MNE-Python library (Gramfort et al., 2013). In addition, EEG recordings are also available in EDF format, and fNIRS recordings in .snirf format. The fNIRS .snirf files are accompanied by event files as .txt tables, [...]
+## Dataset type: derivative (optical density + raw EEG)
 
+- `dataset_description.json` declares `DatasetType: "derivative"` because the upstream fNIRS SNIRF recordings store optical density (`dOD` at `760` and `850` nm, BIDS channel type `NIRSCWOPTICALDENSITY`) rather than raw light intensities, converted unchanged alongside the simultaneous raw EDF+ EEG/ECG/EMG recordings.
 
-## Citation and contact
+## Source and citation
 
-Medvedeva, Aleksandra, Syrov, Nikolay, Yakovlev, Lev, Alieva, Yana, Berkmush-Antipova, Artemiy, Ivanova, Galina, Kaplan, Alexander. "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements". https://doi.org/10.6084/m9.figshare.28904942. This deposit is a converted from upstream recordings BIDS conversion of that release.
+- **Upstream title**: `"Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements"`
+- **Pinned upstream DOI & version**: https://doi.org/10.6084/m9.figshare.28904942 (`Version 1`, Figshare `28904942`)
+- **Creators**: Medvedeva, Aleksandra; Syrov, Nikolay; Yakovlev, Lev; Alieva, Yana; Berkmush-Antipova, Artemiy; Ivanova, Galina; Kaplan, Alexander
+- **Companion *Scientific Data* article**: Medvedeva, A. et al. (2026). *Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements*. *Scientific Data*, https://doi.org/10.1038/s41597-026-06803-5.
 
-## Source
+## Licence and ethics
 
-- Note on clinical acquisition dates and omitted source archives: all EDF header start dates in `sub-*/ses-*/eeg/*.edf` are set to the standard EDF+ anonymized sentinel (`01.01.85`, with `patient`=`X X X X` and `recording`=`Startdate X X X X`), and all SNIRF `MeasurementDate` tags in `sub-*/ses-*/nirs/*.snirf` are coarsened to year-only (`2024-01-01`), so no day- or month-level clinical acquisition dates are retained. The four redundant original ZIP archives (`EEG_EDF.zip`, `EEG_FIF.zip`, `FNIRS_FIF.zip`, `FNIRS_SNIRF.zip`) and `Patients scales.xlsx` are omitted from `sourcedata/figshare_28904942/` and remain available from the upstream CC-BY-4.0 Figshare release (https://doi.org/10.6084/m9.figshare.28904942).
+- **Licence**: `CC-BY-4.0` (matching the Creative Commons Attribution 4.0 International licence declared on Figshare `28904942`; full official text in `LICENSE`).
+- **Ethics approval** (verbatim from Medvedeva et al., *Scientific Data*, 2026, Methods > Study subjects):
+  > "The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology (protocol № 10 dated May 18, 2023)."
+  All participants provided written informed consent prior to participation.
 
-- Repository: figshare (figshare:28904942)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.28904942
-- URL: https://doi.org/10.6084/m9.figshare.28904942
-- Creators (repository metadata): Medvedeva, Aleksandra; Syrov, Nikolay; Yakovlev, Lev; Alieva, Yana; Berkmush-Antipova, Artemiy; Ivanova, Galina; Kaplan, Alexander
-- Publication year: 2025
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1038/s41597-026-06803-5 (Multisession fNIRS-EEG data of Post-Stroke Motor Recovery. Recordings During Intact and Paretic Hand Movements) [dataset config (reviewed)]
+## Dataset summary (At a glance)
 
+- **Participants**: `16` patients with post-stroke upper-limb hemiparesis (`sub-01` through `sub-16`; `participants.tsv` records `participant_id` and `group` = `L` or `R` side of the paretic limb)
+- **Sessions**: `84` BIDS session directories (`ses-1` through `ses-6` across the 16 participants)
+- **Total BIDS recordings**: `941` recordings (`475` fNIRS `.snirf` recordings totaling `23.20` hours + `466` simultaneous EEG/ECG/EMG `.edf` recordings totaling `21.34` hours)
+- **Tasks**: `left` (`task-left`, 237 fNIRS runs) and `right` (`task-right`, 238 fNIRS runs), indicating the target hand cued for movement
+- **Per-recording channel counts**:
+  - **fNIRS (`sub-*/ses-*/nirs/*_nirs.snirf`)**: `140` `NIRSCWOPTICALDENSITY` channels per recording (`70` source-detector pairs across `24` sources and `22` active detectors x `2` wavelengths `760`/`850` nm; `66,500` channels summed across 475 runs) on NIRx NIRSport 16x16 + NIRSport 8x8
+  - **EEG/ECG/EMG (`sub-*/ses-*/eeg/*_eeg.edf`)**: `11` channels per recording (`8` EEG + `1` ECG + `2` hand-muscle EMG channels; `5,126` channels summed across 466 runs) on MCS NVX-52
+- **Sampling rates**: `13.56 Hz` (`13.5634 Hz` exact) for fNIRS SNIRF recordings and `500 Hz` (`500.0 Hz`) for EEG/ECG/EMG EDF recordings
 
-## Licence and ethics status (2026-12-02)
+## Clinical acquisition-date anonymization and `sourcedata/` screening
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology (protocol № 10 dated May 18, 2023).; (protocol № 10 dated May 18, 2023).
+1. **EDF+ headers (`466` files under `sub-*/ses-*/eeg/*.edf`)**: All day-level start dates and recording-field dates were replaced with the standard EDF+ anonymized sentinel (`startdate = 01.01.85`, `patient = X X X X`, `recording = Startdate X X X X`); signal data records are byte-identical to upstream `EEG_EDF.zip`.
+2. **SNIRF headers (`475` files under `sub-*/ses-*/nirs/*.snirf`)**: All `/nirs/metaDataTags/MeasurementDate` entries were coarsened to year-only (`2024-01-01`), `SubjectID` was set to the BIDS participant label (`sub-01`..`sub-16`), and non-essential free-text tags were removed; optical density time series, time vectors, probe geometry, and stimulus tables are preserved unchanged.
+3. **Retained `sourcedata/` inventory (`7` screened files, `0` archives or unscreened clinical spreadsheets)**:
+   - `sourcedata/README` and `sourcedata/LICENCE-source.txt` — upstream `CC-BY-4.0` provenance and screening notes.
+   - `sourcedata/subject_map.tsv` — identity mapping of numeric codes `01`–`16` to BIDS labels `01`–`16` (no personal identifiers or crosswalks).
+   - `sourcedata/figshare_28904942/MANIFEST.tsv` and `sourcedata/figshare_28904942/EXCLUDED.tsv` — SHA-256/MD5 checksums (7/7 MD5 matches against Figshare) and date-screen record.
+   - `sourcedata/figshare_28904942/Preprocessing.ipynb` and `sourcedata/figshare_28904942/README.txt` — upstream preprocessing notebook and dataset README (`date_strings = 0`).
+   - **Omitted upstream files**: The four redundant raw ZIP archives (`EEG_EDF.zip`, `EEG_FIF.zip`, `FNIRS_FIF.zip`, `FNIRS_SNIRF.zip`, whose recordings are represented in BIDS with anonymized dates, plus 12 unmatched EDF runs without a paired fNIRS run) and `Patients scales.xlsx` (clinical scale spreadsheet with date strings) are omitted from `sourcedata/` and remain available at https://doi.org/10.6084/m9.figshare.28904942.
 
+## Conversion, events, optodes, and known issues
 
-## At a glance
+- **fNIRS conversion & events**: `dataTimeSeries` stored channel-by-time in the upstream SNIRF files was transposed to standard SNIRF 1.1 time-by-channel layout without altering values (`dataType` `99999`/`dOD`), verified across all 475 runs with `mne.io.read_raw_snirf`. `5,698` fNIRS event rows in `*_events.tsv` come from the upstream `events/*_evt.txt` tables (`1` = `flash_l`, `2` = `flash_r`, verified against upstream FIF annotations; original 24-row code-32 placeholder `stim` groups remain inside the SNIRF files as released).
+- **EEG conversion & synchronization**: `466` EDF+ recordings matching an fNIRS run are stored under `sub-*/ses-*/eeg/` with `*_events.tsv` extracted from EDF+ annotations (`flash_l`, `flash_r`, `BAD_ACQ_SKIP`), synchronized across all 466 shared runs (per-run report in `code/modalities/eeg_report.json`).
+- **Known probe coordinate issues**: Template 3-D optode positions (`10-5` landmarks, `NIRSCoordinateSystem: "Other"`) are preserved as released. Two upstream discrepancies are documented: (1) detectors `D19`, `D20`, and `D21` carry implausible template coordinates yielding 64–137 mm distances on 9 of the 70 pairs (versus 29.9–41.1 mm on the other 61 pairs; signals are kept, do not use `D19`–`D21` coordinates for distance scaling); (2) the *Scientific Data* article states 24 detectors whereas the deposited data contain 22 active detectors after one malfunctioning detector and its symmetric channels were excluded upstream.
 
-- 16 participant(s); 475 SNIRF recording(s); task(s): left, right; device (sidecar): NIRx Medizintechnik GmbH NIRSport 16x16 + NIRSport 8x8; sampling 13.5634 Hz (conversion is converted from upstream recordings; details in Conversion below).
+## Directory layout
 
-## Contents of this copy
-
-- Recordings converted: 475 of 475 selected (snirf files in the release); subjects: 16; total duration: 23.201 h.
-- fNIRS recording files found by the census, by format: {'snirf': 475}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'fif': 940, 'edf': 478, 'ipynb': 1, 'xlsx': 1}. They stay available from the source repository.
-- The EEG recordings of EEG_EDF.zip (with ECG and EMG) are included (section 'EEG (added to this copy)'). Not converted: the FIF copies of the EEG and fNIRS recordings (EEG_FIF.zip, FNIRS_FIF.zip), the event tables events/*_evt.txt, Preprocessing.ipynb and Patients scales.xlsx. They stay available from the source repository.
-- Tasks (BIDS task labels): left, right.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type: optical density at 760/850 nm (source README: 'The fNIRS signal comprises optical density data'); the SNIRF files label it raw-DC (dataType 1)
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWOPTICALDENSITY': 66500}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 16 converted subjects. Columns group come from the source participants.tsv or the recording file headers (16 subjects).
-- group = side of the paretic limb (L or R), from the source file names (source README field 2).
-- Clinical scales are in 'Patients scales.xlsx' of the release and are not copied.
-- Census value, population: Stroke (source: paper (gold)).
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 475 of 475 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: dataTimeSeries stored channel x time in the source is written time x channel (SNIRF layout); values unchanged; events.tsv from the release files events/<recording>_evt.txt (rows: sample index, 0, code; onset = sample / sampling rate); code 1 = flash_l and 2 = flash_r as labelled by the release FIF annotations (checked on 6 recordings: 72/72 labels agree, onsets within 1e-5 s). The SNIRF stim groups (a placeholder list of 24 identical code-32 events, mostly after the end of the recording) are kept in the SNIRF files as released; measurementList dataType of 140 channels set to 99999/dOD (release README.txt: 'The fNIRS signal comprises optical density data recorded at wavelengths of 760 nm and 850 nm' (the SNIRF files store dataType 1, dataTypeLabel raw-DC)); values unchanged.
-
-## Known issues
-
-- Optode positions of detectors D19, D20 and D21 in the source SNIRF probe are not plausible for the channels that use them (positions kept as released): with the stored positions 9 of the 70 source-detector channels measure 64-137 mm, namely S24-D19 64.3 mm, S14-D19 78.6 mm, S20-D19 95.0 mm, S21-D20 93.1 mm, S23-D20 102.0 mm, S4-D20 131.8 mm, S22-D20 132.5 mm, S21-D21 94.7 mm and S20-D21 136.6 mm, while the other 61 channels measure 29.9-41.1 mm. All sessions store the same positions. The signals of these 9 channels are kept and their channels.tsv status is unchanged; do not use the positions of D19-D21 (or distances derived from them) for localisation or distance-based processing.
-- Paper/report check, placement.n_detectors: the data descriptor states 24 (doi:10.1038/s41597-026-06803-5, Methods > Signal recording, paragraph 13); the deposited data show 22 (match note: one detector malfunctioned; its channels and their symmetric counterparts were excluded (deposit has 22 detectors)). The data were kept as released (raw data are the reference).
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source SNIRF probe, on a template head with 10-5 landmarks (probe landmarkPos3D); the frame is not named in the source, positions were not digitised per subject
-- Census position class: (a) MNI / template 3D.
-
-## Events
-
-- 5698 events over all runs, one events.tsv per run with events. For 475 runs the events come from release files other than the recording file or from the schedule the release states (see the notes below); the SNIRF stim groups are kept as in the source.
-- Task label = target hand of the run (task-left, task-right); session = rehabilitation session 1-6 (session 1 = first day of rehabilitation); run = run number in the file name. Source README: 'flash_l' / 'flash_r' = side of the flashing visual stimulus; the stimulus on the target side is the movement cue, the other side is non-target (no movement).
-- Condition labels found by the census (in the release files; not necessarily in events.tsv): 32.
-
-## Known gaps
-
-- the SNIRF stim groups of the release hold a placeholder list (24 identical code-32 events); they are kept in the SNIRF files as released, events.tsv holds the release's events/*_evt.txt events.
-
-## EEG (added to this copy)
-
-- The release file EEG_EDF.zip holds one EEG recording per fNIRS run, named like the fNIRS files. The 466 recordings that have an fNIRS run in this copy (16 subjects) were added under sub-*/ses-*/eeg/ with the subject, session, task and run labels of the fNIRS files. Total duration 21.34 h; sampling rate 500.0 Hz. Not added: 12 EEG files without an fNIRS run in this copy (they stay in the source release).
-- The EDF data records are the release's bytes (checked for all 466 files); only the EDF header was anonymised (patient and recording fields 'X', start date by the convention of this copy). EEG_FIF.zip holds the same runs in FIF and is not added.
-- Channels (counts over all recordings): {'ecg': 466, 'eeg': 3728, 'emg': 932}. EKG is typed ECG and the hand-muscle channels (LH, RH, left EDC, right EDC) EMG, following the release README ('EEG signals ... accompanied by ECG and EMG recordings'); the electrode set differs between subjects as in the release. Units: microvolts as stated in the EDF headers (MNE reads volts). Median absolute EEG value per recording 0.25-111.592 microvolts; median absolute deviation from the channel median 0.0-112.44 microvolts; median sample-to-sample change 0.0-22.999 microvolts (first 60 s).
-- Events: the EDF+ annotations of each file (flash_l, flash_r: side of the flashing cue, as in the fNIRS events; BAD_ACQ_SKIP: acquisition gap marked by the release's export), one events.tsv row per annotation. Sync with the fNIRS run (flash_l/flash_r onsets against the fNIRS events.tsv, one constant offset per run, tolerance 0.1 s or 1.5 fNIRS samples, whichever is larger): 466 shared.  Per-run numbers are in code/modalities/eeg_report.json.
-- PowerLineFrequency: from the EEG spectrum of each recording (n/a where neither 50 nor 60 Hz stands out); EEGReference: not stated in the release (n/a).
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/figshare_28904942/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 8 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41597-026-06803-5
-
-## Paper and verification
-
-- Data descriptor: Alexandra Medvedeva (first author) (2026). Multisession fNIRS-EEG data of Post-Stroke Motor Recovery. Recordings During Intact and Paretic Hand Movements. Scientific Data. https://doi.org/10.1038/s41597-026-06803-5
-- Association with this dataset: confirmed (data statement: Scientific Data descriptor of figshare 28904942 / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.28904942 and https://doi.org/10 [...]; N: 16 patients with upper-limb hemiparesis after stroke / deposit Current exact main: 16 subjects; nirs475, eeg466; device: NIRSport 16x16 + NIRSport 8x8, 24 sources, 24 detectors, 70 functional channels, 13.56 Hz, 760/850 nm / deposit Current NIRS metadata: {"Manufacturer": [...]; task: paretic and intact hand movements, multiple sessions / deposit Current tasks {"right": 238, "left": 237}; authors: Medvedeva et al., Scientific Data 2026 / deposit Authors Medvedeva, Syrov, Yakovlev, Alieva, Berkmush-Antipova, Ivanova, Kaplan).
-- Checked against this deposit at commit 503a5ec31a84 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the data descriptor in this deposit: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
-- Agrees (8): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (13.56); placement.n_sources (24); placement.n_channels (70); participants.n (16); eeg.n_channels (8); eeg.sampling_rate_hz (500).
-- Filled in from the data descriptor (2): ManufacturersModelName = NIRSport 16x16 + NIRSport 8x8 in *_nirs.json (475 files) (doi:10.1038/s41597-026-06803-5, Methods > Signal recording, paragraph 13); EthicsApprovals = The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology (pr [...] in dataset_description.json (doi:10.1038/s41597-026-06803-5, Methods > Study subjects, paragraph 7).
-- Stated by the data descriptor, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (10): placement.sd_distance_mm (30); placement.regions (sensorimotor cortex, adjacent areas); placement.system (10-20 (scalp schematic); EEG at 10-5 sites); participants.age_mean (57.2); participants.age_sd (9.68); participants.age_range (42, 71); participants.age_unit (years); participants.population (patients: stroke (upper-limb hemiparesis; 13 subacute, 3 chronic)); eeg.make (MCS); eeg.model (NVX-52).
-- Disagrees (1): placement.n_detectors: deposit 22, data descriptor 24. The data were kept; see Known issues.
-- Ethics (data descriptor): "The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology (protocol № 10 dated May 18, 2023)." "(protocol № 10 dated May 18, 2023)" (doi:10.1038/s41597-026-06803-5, Methods > Study subjects, paragraph 7); consent: "All participants provided written informed consent after receiving a comprehensive explanation of the experimental procedures.".
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (3 x .json) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+```text
+nm000777/
+├── dataset_description.json
+├── README
+├── CHANGES
+├── LICENSE
+├── participants.tsv
+├── participants.json
+├── task-left_events.json
+├── task-right_events.json
+├── sub-01/ .. sub-16/            # 16 participants, 84 ses-* folders (475 nirs/*.snirf + 466 eeg/*.edf = 941 runs)
+├── derivatives/
+│   ├── fnirs-montage/            # 3-D optode and channel montage tables
+│   └── neuralreport/             # 4-file NeuralReport QC summary
+├── code/                         # Sanitized conversion, modalities, pipeline, paper_match, processing, and QC scripts
+└── sourcedata/                   # 7 screened provenance, licence, manifest, notebook, and numeric map files
+    ├── LICENCE-source.txt
+    ├── README
+    ├── subject_map.tsv
+    └── figshare_28904942/
+        ├── EXCLUDED.tsv
+        ├── MANIFEST.tsv
+        ├── Preprocessing.ipynb
+        └── README.txt
+```

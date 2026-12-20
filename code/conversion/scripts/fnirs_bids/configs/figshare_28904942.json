@@ -39,5 +39,7 @@
  "events_source_note": "events.tsv from the release files events/<recording>_evt.txt (rows: sample index, 0, code; onset = sample / sampling rate); code 1 = flash_l and 2 = flash_r as labelled by the release FIF annotations (checked on 6 recordings: 72/72 labels agree, onsets within 1e-5 s). The SNIRF stim groups (a placeholder list of 24 identical code-32 events, mostly after the end of the recording) are kept in the SNIRF files as released",
  "known_gaps": [
   "the SNIRF stim groups of the release hold a placeholder list (24 identical code-32 events); they are kept in the SNIRF files as released, events.tsv holds the release's events/*_evt.txt events"
- ]
+ ],
+ "name": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
+ "license": "CC-BY-4.0"
 }
