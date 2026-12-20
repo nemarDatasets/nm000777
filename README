@@ -37,9 +37,9 @@ BIDS (`BIDSVersion` `1.10.0`, SNIRF 1.1 + EDF+) conversion of the multimodal pos
 
 1. **EDF+ headers (`466` files under `sub-*/ses-*/eeg/*.edf`)**: All day-level start dates and recording-field dates were replaced with the standard EDF+ anonymized sentinel (`startdate = 01.01.85`, `patient = X X X X`, `recording = Startdate X X X X`); signal data records are byte-identical to upstream `EEG_EDF.zip`.
 2. **SNIRF headers (`475` files under `sub-*/ses-*/nirs/*.snirf`)**: All `/nirs/metaDataTags/MeasurementDate` entries were coarsened to year-only (`2024-01-01`), `SubjectID` was set to the BIDS participant label (`sub-01`..`sub-16`), and non-essential free-text tags were removed; optical density time series, time vectors, probe geometry, and stimulus tables are preserved unchanged.
-3. **Retained `sourcedata/` inventory (`7` screened files, `0` archives or unscreened clinical spreadsheets)**:
+3. **Retained `sourcedata/` inventory (`6` screened files, `0` archives or unscreened clinical spreadsheets)**:
    - `sourcedata/README` and `sourcedata/LICENCE-source.txt` — upstream `CC-BY-4.0` provenance and screening notes.
-   - `sourcedata/subject_map.tsv` — identity mapping of numeric codes `01`–`16` to BIDS labels `01`–`16` (no personal identifiers or crosswalks).
+   - No subject crosswalk table (`subject_map.tsv`) is shipped; `sub-01`–`sub-16` match the anonymous upstream numeric subject numbers directly.
    - `sourcedata/figshare_28904942/MANIFEST.tsv` and `sourcedata/figshare_28904942/EXCLUDED.tsv` — SHA-256/MD5 checksums (7/7 MD5 matches against Figshare) and date-screen record.
    - `sourcedata/figshare_28904942/Preprocessing.ipynb` and `sourcedata/figshare_28904942/README.txt` — upstream preprocessing notebook and dataset README (`date_strings = 0`).
    - **Omitted upstream files**: The four redundant raw ZIP archives (`EEG_EDF.zip`, `EEG_FIF.zip`, `FNIRS_FIF.zip`, `FNIRS_SNIRF.zip`, whose recordings are represented in BIDS with anonymized dates, plus 12 unmatched EDF runs without a paired fNIRS run) and `Patients scales.xlsx` (clinical scale spreadsheet with date strings) are omitted from `sourcedata/` and remain available at https://doi.org/10.6084/m9.figshare.28904942.
@@ -62,15 +62,17 @@ nm000777/
 ├── participants.json
 ├── task-left_events.json
 ├── task-right_events.json
-├── sub-01/ .. sub-16/            # 16 participants, 84 ses-* folders (475 nirs/*.snirf + 466 eeg/*.edf = 941 runs)
+├── sub-01/ .. sub-16/            # 16 participant directories (84 ses-* session folders total)
+│   └── ses-1/ .. ses-6/
+│       ├── nirs/                 # 475 runs: *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
+│       └── eeg/                  # 466 runs: *_eeg.edf, *_eeg.json, *_channels.tsv, *_events.tsv, *_events.json
 ├── derivatives/
 │   ├── fnirs-montage/            # 3-D optode and channel montage tables
-│   └── neuralreport/             # 4-file NeuralReport QC summary
+│   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
 ├── code/                         # Sanitized conversion, modalities, pipeline, paper_match, processing, and QC scripts
-└── sourcedata/                   # 7 screened provenance, licence, manifest, notebook, and numeric map files
+└── sourcedata/                   # 6 screened provenance, licence, manifest, notebook, and source README files
     ├── LICENCE-source.txt
     ├── README
-    ├── subject_map.tsv
     └── figshare_28904942/
         ├── EXCLUDED.tsv
         ├── MANIFEST.tsv

@@ -1,6 +1,6 @@
 1.0.21	2026-12-20
   - Wrote official NEMAR CC-BY-4.0 LICENSE text matching dataset_description.json License and deduplicated EthicsApprovals.
-  - Reconciled README with exact on-disk BIDS structure (16 participants, 84 sessions, 941 total recordings: 475 SNIRF at 140 channels/recording and 13.56 Hz + 466 EDF at 11 channels/recording and 500 Hz), clinical EDF/SNIRF date anonymization details, retained 7-file sourcedata/ inventory, and Directory layout section.
+  - Reconciled README with exact on-disk BIDS structure (16 participants, 84 sessions, 941 total recordings: 475 SNIRF at 140 channels/recording and 13.56 Hz + 466 EDF at 11 channels/recording and 500 Hz), clinical EDF/SNIRF date anonymization details, retained 6-file sourcedata/ inventory (removed sourcedata/subject_map.tsv crosswalk), and Directory layout section.
   - Replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders, aligned dataset_text.py and figshare_28904942.json Name/License metadata, and cleaned phantom paths and tab headers in CHANGES.
 
 1.0.20	2026-12-15
@@ -59,7 +59,7 @@
   - Documented implausible template optode coordinates on detectors D19–D21 (9 of 70 pairs) in README Known issues while keeping released signal and position arrays intact.
 
 1.0.2	2026-11-05
-  - Refreshed code/, code/qc/, and code/processing/, and relocated participant-code table to sourcedata/subject_map.tsv.
+  - Refreshed code/, code/qc/, and code/processing/.
 
 1.0.1	2026-11-05
   - Added sourcedata/ manifests, code/ converter snapshot (778b30764e), and code/qc/.
