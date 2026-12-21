@@ -488,7 +488,7 @@
   },
   "source_maps": [
    {
-    "file": "sourcedata/subject_map.tsv",
+    "file": "sourcedata/participant_table.tsv",
     "rows": 16,
     "sha256": "ae71bab6db4835933588802edb8dd94943da6a32ad5a71620ebf5a4b32313fa1",
     "old_map_rows": 16,

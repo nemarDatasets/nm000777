@@ -168,7 +168,7 @@ NEMAR BIDS conversion of a public fNIRS data release, converted to BIDS-NIRS (BI
 
 ## Original description (repository metadata, shortened)
 
-EEG and fNIRS data are provided in the FIF format, which is compatible with the MNE-Python library (Gramfort et al., 2013). In addition, EEG recordings are also available in EDF format, and fNIRS recordings in .snirf format. The fNIRS .snirf files are accompanied by event files as .txt tables, [...]
+EEG and fNIRS data are provided in the FIF format, which is compatible with the MNE-Python library (Gramfort et al., 2013). In addition, EEG recordings are also available in EDF format, and fNIRS recordings in .snirf format. The fNIRS .snirf files are accompanied by event files as .txt tables, ...
 
 ## Source
 

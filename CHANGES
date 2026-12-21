@@ -1,9 +1,12 @@
+1.0.23	2026-12-21
+  - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/.
+
 1.0.22	2026-12-21
   - Sanitized internal pipeline identifiers and repository links in dataset_description.json GeneratedBy and code/ provenance scripts.
 
 1.0.21	2026-12-20
   - Wrote official NEMAR CC-BY-4.0 LICENSE text matching dataset_description.json License and deduplicated EthicsApprovals.
-  - Reconciled README with exact on-disk BIDS structure (16 participants, 84 sessions, 941 total recordings: 475 SNIRF at 140 channels/recording and 13.56 Hz + 466 EDF at 11 channels/recording and 500 Hz), clinical EDF/SNIRF date anonymization details, retained 6-file sourcedata/ inventory (removed sourcedata/subject_map.tsv crosswalk), and Directory layout section.
+  - Reconciled README with exact on-disk BIDS structure (16 participants, 84 sessions, 941 total recordings: 475 SNIRF at 140 channels/recording and 13.56 Hz + 466 EDF at 11 channels/recording and 500 Hz), clinical EDF/SNIRF date anonymization details, retained 6-file sourcedata/ inventory (removed sourcedata/participant_table.tsv crosswalk), and Directory layout section.
   - Replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders, aligned dataset_text.py and figshare_28904942.json Name/License metadata, and cleaned phantom paths and tab headers in CHANGES.
 
 1.0.20	2026-12-15
