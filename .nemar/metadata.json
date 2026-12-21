@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "A multisession dataset of simultaneous fNIRS and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis, acquired during cued movements of the intact and paretic hands across up to six sessions. It supports the study of motor recovery after stroke. The fNIRS data are stored as optical density at 760 and 850 nm in SNIRF format, and the EEG/ECG/EMG data as EDF+, organized in BIDS.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems (70 source-detector pairs, 760/850 nm, ~13.56 Hz). EEG, ECG and EMG (8 EEG, 1 ECG, 2 EMG channels) were recorded with an MCS NVX-52 at 500 Hz. Participants performed left- or right-hand movements cued by visual flashes over multiple sessions.",
+  "description": "A multisession dataset of simultaneous fNIRS and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis, collected during movement of the intact and paretic hands across up to six sessions to track motor recovery. The fNIRS data are stored as optical density at 760 and 850 nm in SNIRF format, and the EEG, ECG and EMG data are stored as EDF+. This is a BIDS conversion of the Figshare release, with anonymized acquisition dates and event tables for left and right hand cues.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems (70 source-detector pairs, 760/850 nm, about 13.56 Hz). EEG (8 channels), ECG and 2 hand-muscle EMG channels were recorded simultaneously with an MCS NVX-52 at 500 Hz. Patients performed cued left- or right-hand movements across sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -104,5 +104,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7f1e3b68e40d04cce8f36bf7d1904c7f547a31a6316275aad5a547e450056fe9"
+  "source_hash": "eef7b85be4d60e54d2f5be893ceb478dae18b12270dcc234bf753a2d6a9b3748"
 }
