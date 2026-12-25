@@ -1,6 +1,6 @@
 # Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files (`sourcedata/`) are not part of this NEMAR copy. They remain available from Figshare at https://doi.org/10.6084/m9.figshare.28904942.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--026--06803--5-blue)](https://doi.org/10.1038/s41597-026-06803-5)
 
@@ -35,16 +35,14 @@ BIDS (`BIDSVersion` `1.10.0`, SNIRF 1.1 + EDF+) conversion of the multimodal pos
   - **EEG/ECG/EMG (`sub-*/ses-*/eeg/*_eeg.edf`)**: `11` channels per recording (`8` EEG + `1` ECG + `2` hand-muscle EMG channels; `5,126` channels summed across 466 runs) on MCS NVX-52
 - **Sampling rates**: `13.56 Hz` (`13.5634 Hz` exact) for fNIRS SNIRF recordings and `500 Hz` (`500.0 Hz`) for EEG/ECG/EMG EDF recordings
 
-## Clinical acquisition-date anonymization and `sourcedata/` screening
+## Clinical acquisition-date anonymization and omitted source files
 
 1. **EDF+ headers (`466` files under `sub-*/ses-*/eeg/*.edf`)**: All day-level start dates and recording-field dates were replaced with the standard EDF+ anonymized sentinel (`startdate = 01.01.85`, `patient = X X X X`, `recording = Startdate X X X X`); signal data records are byte-identical to upstream `EEG_EDF.zip`.
 2. **SNIRF headers (`475` files under `sub-*/ses-*/nirs/*.snirf`)**: All `/nirs/metaDataTags/MeasurementDate` entries were coarsened to year-only (`2024-01-01`), `SubjectID` was set to the BIDS participant label (`sub-01`..`sub-16`), and non-essential free-text tags were removed; optical density time series, time vectors, probe geometry, and stimulus tables are preserved unchanged.
-3. **Retained `sourcedata/` inventory (`6` screened files, `0` archives or unscreened clinical spreadsheets)**:
-   - `sourcedata/README` and `sourcedata/LICENCE-source.txt` — upstream `CC-BY-4.0` provenance and screening notes.
-   - No subject crosswalk table (`participant_table.tsv`) is shipped; `sub-01`–`sub-16` match the anonymous upstream numeric subject numbers directly.
-   - `sourcedata/figshare_28904942/MANIFEST.tsv` and `sourcedata/figshare_28904942/EXCLUDED.tsv` — SHA-256/MD5 checksums (7/7 MD5 matches against Figshare) and date-screen record.
-   - `sourcedata/figshare_28904942/Preprocessing.ipynb` and `sourcedata/figshare_28904942/README.txt` — upstream preprocessing notebook and dataset README (`date_strings = 0`).
-   - **Omitted upstream files**: The four redundant raw ZIP archives (`EEG_EDF.zip`, `EEG_FIF.zip`, `FNIRS_FIF.zip`, `FNIRS_SNIRF.zip`, whose recordings are represented in BIDS with anonymized dates, plus 12 unmatched EDF runs without a paired fNIRS run) and `Patients scales.xlsx` (clinical scale spreadsheet with date strings) are omitted from `sourcedata/` and remain available at https://doi.org/10.6084/m9.figshare.28904942.
+3. **Omitted upstream files**: None of the seven Figshare files is shipped in its original form.
+   - `EEG_EDF.zip`, `EEG_FIF.zip`, `FNIRS_FIF.zip` and `FNIRS_SNIRF.zip` are represented here by the converted BIDS recordings. The 12 EDF runs without a paired fNIRS run were not converted.
+   - `Patients scales.xlsx` (clinical scales, with date strings), `Preprocessing.ipynb` and `README.txt` are not included.
+   - `sub-01` to `sub-16` use the anonymous subject numbers of the Figshare release.
 
 ## Conversion, events, optodes, and known issues
 
@@ -52,7 +50,7 @@ BIDS (`BIDSVersion` `1.10.0`, SNIRF 1.1 + EDF+) conversion of the multimodal pos
 - **EEG conversion & synchronization**: `466` EDF+ recordings matching an fNIRS run are stored under `sub-*/ses-*/eeg/` with `*_events.tsv` extracted from EDF+ annotations (`flash_l`, `flash_r`, `BAD_ACQ_SKIP`), synchronized across all 466 shared runs (per-run report in `code/modalities/eeg_report.json`).
 - **Known probe coordinate issues**: Template 3-D optode positions (`10-5` landmarks, `NIRSCoordinateSystem: "Other"`) are preserved as released. Two upstream discrepancies are documented: (1) detectors `D19`, `D20`, and `D21` carry implausible template coordinates yielding 64–137 mm distances on 9 of the 70 pairs (versus 29.9–41.1 mm on the other 61 pairs; signals are kept, do not use `D19`–`D21` coordinates for distance scaling); (2) the *Scientific Data* article states 24 detectors whereas the deposited data contain 22 active detectors after one malfunctioning detector and its symmetric channels were excluded upstream.
 
-Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
+Note: Any timestamps appearing in `derivatives/neuralreport/` or `code/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
 
 ## Directory layout
 
@@ -73,13 +71,5 @@ nm000777/
 ├── derivatives/
 │   ├── fnirs-montage/            # 3-D optode and channel montage tables
 │   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
-├── code/                         # Sanitized conversion, modalities, pipeline, paper_match, processing, and QC scripts
-└── sourcedata/                   # 6 screened provenance, licence, manifest, notebook, and source README files
-    ├── LICENCE-source.txt
-    ├── README
-    └── figshare_28904942/
-        ├── EXCLUDED.tsv
-        ├── MANIFEST.tsv
-        ├── Preprocessing.ipynb
-        └── README.txt
+└── code/                         # Conversion, modalities, pipeline, paper_match, processing, and QC scripts
 ```

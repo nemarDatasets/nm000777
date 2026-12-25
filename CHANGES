@@ -1,3 +1,7 @@
+1.0.24	2026-12-25
+  - README, code/README and participants.json now describe the current files: sourcedata/ is not included, and the omitted Figshare files are listed.
+  - Replaced contact addresses in code/ with a placeholder and removed references to other datasets and a local environment name. No recording, channel or event file changed.
+
 1.0.23	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/.
