@@ -49,7 +49,7 @@
   - Set DatasetType to derivative (optical density fNIRS signals) and documented upstream processing in GeneratedBy and README.
 
 1.0.13	2026-11-18
-  - Updated sourcedata/LICENCE-source.txt to reflect open CC-BY-4.0 redistribution terms.
+  - Updated license documentation to reflect open CC-BY-4.0 redistribution terms.
 
 1.0.12	2026-11-18
   - Added root LICENSE and Version field in dataset_description.json.
