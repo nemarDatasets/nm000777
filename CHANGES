@@ -1,3 +1,7 @@
+1.0.25	2026-12-26
+  - EEG sidecars: added the amplifier (MCS NVX-52) and the reference (T9 and T10) stated in the paper.
+  - README: documented the two sets of EEG channel names found in the source files, and corrected the description of the SNIRF SubjectID and MeasurementTime tags. No recording, channel or event file changed.
+
 1.0.24	2026-12-25
   - README, code/README and participants.json now describe the current files: sourcedata/ is not included, and the omitted Figshare files are listed.
   - Replaced contact addresses in code/ with a placeholder and removed references to other datasets and a local environment name. No recording, channel or event file changed.
