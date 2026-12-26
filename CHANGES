@@ -1,3 +1,6 @@
+1.0.27	2026-12-26
+  - Rewrote all 475 SNIRF files as new HDF5 files, so that an earlier MeasurementDate placeholder (the same month-level value in every file) no longer remains in unused bytes. Every dataset and attribute is unchanged.
+
 1.0.26	2026-12-26
   - SourceDatasets, ReferencesAndLinks and README now cite the DOI of the converted Figshare version (version 1).
   - README: the licence sentence names where the CC-BY-4.0 statement is recorded (DataCite metadata of the Figshare record).
