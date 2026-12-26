@@ -1,3 +1,8 @@
+1.0.26	2026-12-26
+  - SourceDatasets, ReferencesAndLinks and README now cite the DOI of the converted Figshare version (version 1).
+  - README: the licence sentence names where the CC-BY-4.0 statement is recorded (DataCite metadata of the Figshare record).
+  - code/README and code/qc/README no longer list plots that are not shipped. No recording, channel or event file changed.
+
 1.0.25	2026-12-26
   - EEG sidecars: added the amplifier (MCS NVX-52) and the reference (T9 and T10) stated in the paper.
   - README: documented the two sets of EEG channel names found in the source files, and corrected the description of the SNIRF SubjectID and MeasurementTime tags. No recording, channel or event file changed.
