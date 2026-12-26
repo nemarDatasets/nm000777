@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "Multisession simultaneous fNIRS and EEG recordings from 16 patients with post-stroke upper-limb hemiparesis, collected over up to six sessions during cued movements of the intact and paretic hands. The dataset includes optical density fNIRS (760 and 850 nm) in SNIRF format and EEG/ECG/EMG recordings in EDF+ format, organized according to BIDS. It supports research on neural and hemodynamic correlates of post-stroke motor recovery.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport devices (70 source-detector pairs, 760/850 nm, ~13.56 Hz), and simultaneous EEG (8 channels), ECG and 2 EMG channels were recorded with an MCS NVX-52 at 500 Hz. Participants performed cued left or right hand movement tasks across multiple sessions.",
+  "description": "A multisession dataset of simultaneous fNIRS and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis, acquired during cued movements of the intact and paretic hands across up to six sessions. It supports the study of motor recovery after stroke. This BIDS conversion contains fNIRS optical density data (760 and 850 nm) in SNIRF format and raw EEG in EDF+ format.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems (24 sources, 22 active detectors, 70 source-detector pairs, 13.56 Hz). EEG, ECG and EMG (8 EEG, 1 ECG, 2 EMG channels) were recorded at 500 Hz with an MCS NVX-52. Participants performed cued left- or right-hand movements across sessions, with flash cues marked as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,19 +42,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "Motor recovery"
+      "term": "motor recovery"
     },
     {
-      "term": "Paresis",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010291"
+      "term": "hand movement"
     },
     {
-      "term": "Hand movement"
+      "term": "hemiparesis"
     },
     {
-      "term": "Multimodal neuroimaging"
+      "term": "multimodal neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -106,5 +103,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "017eec501e23c87b8fc767150231632402178db0551769c817d0d530b57eb950"
+  "source_hash": "d999e414f14e14577a30c8caa38a3789f4734b6ebf482e6976adae25f285b641"
 }
