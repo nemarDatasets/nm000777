@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "Multisession simultaneous fNIRS and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis, acquired during cued movements of the intact and paretic hand across up to six sessions. The fNIRS data are optical density at 760 and 850 nm from NIRx NIRSport systems, and the EEG/ECG/EMG data were recorded at 500 Hz on an MCS NVX-52. This BIDS conversion of the Figshare release supports study of motor recovery and multimodal neuroimaging after stroke.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems (24 sources, 22 active detectors, 70 source-detector pairs, 760/850 nm, about 13.56 Hz). Simultaneous EEG (8 channels), ECG and 2 hand-muscle EMG channels were recorded at 500 Hz with an MCS NVX-52. Patients performed cued left- or right-hand movements across up to six sessions.",
+  "description": "A multisession dataset of simultaneous fNIRS and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis, acquired across up to six sessions during cued movements of the intact and paretic hands. The fNIRS data are optical density signals at 760 and 850 nm from 70 source-detector pairs, recorded alongside 8-channel EEG, ECG and two hand-muscle EMG channels. The dataset is released in BIDS format to support research on post-stroke motor recovery and multimodal brain-signal analysis.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport devices (24 sources, 22 active detectors, 760 and 850 nm, about 13.56 Hz). EEG, ECG and EMG were recorded simultaneously with an MCS NVX-52 amplifier at 500 Hz. Patients performed cued left- or right-hand movements across up to six sessions, with flash cues marked as events. The study was approved by the Skolkovo Institute of Science and Technology ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -99,7 +99,7 @@
     "22.07 GB (1978 files)"
   ],
   "formats": [
-    ".edf",
+    ".eeg",
     ".html",
     ".json",
     ".md",
@@ -108,7 +108,9 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yml"
   ],
-  "source_hash": "2354d907308a2bd9ac932cee9347ffff781e8af0952e022d40b434686587abc1"
+  "source_hash": "515fb8af914c6dec84eeb10cca800d1052516fa14611a39a73da190f3b51f02e"
 }
