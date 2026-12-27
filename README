@@ -74,3 +74,7 @@ nm000777/
 │   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
 └── code/                         # Conversion, modalities, pipeline, processing, and QC scripts
 ```
+
+## Ethics
+
+> "The research protocol was approved by the Local Ethics Committee of the Skolkovo Institute of Science and Technology (protocol № 10 dated May 18, 2023)."
