@@ -11,7 +11,7 @@ DataFile=sub-05_ses-5_task-right_run-2_eeg.eeg
 ;             <Date (YYYYMMDDhhmmssuuuuuu)>
 ; Fields are delimited by commas, some fields might be omitted (empty).
 ; Commas in type or description text are coded as "\1".
-Mk1=New Segment,,1,1,0,19850101000000000000
+Mk1=New Segment,,1,1,0
 Mk2=Stimulus,S  0,13351,2,0
 Mk3=Stimulus,S  0,18943,1,0
 Mk4=Stimulus,S  0,24536,1,0

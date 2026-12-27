@@ -4,7 +4,7 @@ FCC4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
 CCP3	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
 CCP4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
 FCC5	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-A1	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+A1	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	bad	flat
 FCC6	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
 A2	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
 RH	EMG	µV	0.0	250.0	hand extensor EMG (release README: EEG accompanied by ECG and EMG)	500.0	good	n/a
