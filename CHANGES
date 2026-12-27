@@ -1,3 +1,8 @@
+1.0.28	2026-12-27
+  - Reconverted all 466 EEG recordings from genuine upstream Figshare EEG_FIF.zip (10.6084/m9.figshare.28904942.v1) to lossless BrainVision IEEE_FLOAT_32 (.vhdr/.vmrk/.eeg) with anonymized meas_date (1985-01-01 00:00:00), removing the superseded quantized 16-bit .edf files.
+  - Rebuilt all 475 SNIRF files value-by-value in HDF5 w-mode (gzip=1) with MeasurementDate=1985-01-01 and MeasurementTime=00:00:00.
+  - Regenerated derivatives/neuralreport/ in regular Git.
+
 1.0.27	2026-12-26
   - Rewrote all 475 SNIRF files as new HDF5 files, so that an earlier MeasurementDate placeholder (the same month-level value in every file) no longer remains in unused bytes. Every dataset and attribute is unchanged.
 
@@ -64,7 +69,7 @@
   - Pointed GeneratedBy CodeURL to in-repo code/ and added paper DOI badge to README.
 
 1.0.8	2026-11-13
-  - Cleaned internal tool labels in code/paper_match/ notes.
+  - Cleaned internal tool labels in paper-matching notes (later removed).
 
 1.0.7	2026-11-11
   - Added derivatives/fnirs-montage/ (175 text files) and provenance record code/track2/wave_dce.json.
@@ -73,7 +78,7 @@
   - Added Funding metadata to dataset_description.json from Crossref record doi:10.1038/s41597-026-06803-5.
 
 1.0.5	2026-11-08
-  - Added code/paper_match/ verification against Medvedeva et al. (2026, doi:10.1038/s41597-026-06803-5), added EthicsApprovals to dataset_description.json, and populated ManufacturersModelName in 475 *_nirs.json sidecars.
+  - Added paper-matching verification (later removed) against Medvedeva et al. (2026, doi:10.1038/s41597-026-06803-5), added EthicsApprovals to dataset_description.json, and populated ManufacturersModelName in 475 *_nirs.json sidecars.
 
 1.0.4	2026-11-08
   - Added 466 simultaneous EDF+ EEG/ECG/EMG recordings under sub-*/ses-*/eeg/ with EDF+ annotation events and code/modalities/ conversion scripts.
