@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "A multisession dataset of simultaneous fNIRS and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis, collected over up to six sessions during cued movements of the intact and paretic hands. The fNIRS data are optical density at 760 and 850 nm, and the electrophysiological recordings are stored as lossless BrainVision files. This BIDS conversion supports the study of motor recovery after stroke and multimodal brain signal analysis.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems at about 13.56 Hz (70 source-detector pairs, 760 and 850 nm). EEG, ECG and EMG were recorded simultaneously with an MCS NVX-52 at 500 Hz (8 EEG, 1 ECG, 2 EMG channels). Patients performed cued left- or right-hand movements across multiple sessions.",
+  "description": "A multisession dataset of simultaneous functional near-infrared spectroscopy (fNIRS) and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis. Recordings were collected over up to six sessions during cued movements of the intact and paretic hands, to track motor recovery. This BIDS copy provides fNIRS optical density data in SNIRF format and raw EEG in BrainVision format, with events and optode information.",
+  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems at 760 and 850 nm (about 13.56 Hz; 70 source-detector pairs). Simultaneous 8-channel EEG, ECG and 2-channel hand EMG were recorded at 500 Hz with an MCS NVX-52. Participants performed cued left- or right-hand movements across up to six sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9ad060d6d2e97166baa29df6886d0a43410713b97e7a3b4d7c3ee01299df1b83"
+  "source_hash": "73ff7dfc7274e6cccaa03d0c6e00d4e0bc3cb06111e6b857ac15e334a11dce94"
 }
