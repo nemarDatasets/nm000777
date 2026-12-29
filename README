@@ -52,6 +52,7 @@ BIDS (`BIDSVersion` `1.10.0`, SNIRF 1.1 + BrainVision `IEEE_FLOAT_32`) conversio
 - **Known probe coordinate issues**: Template 3-D optode positions (`10-5` landmarks, `NIRSCoordinateSystem: "Other"`) are preserved as released. Two upstream discrepancies are documented: (1) detectors `D19`, `D20`, and `D21` carry implausible template coordinates yielding 64–137 mm distances on 9 of the 70 pairs (versus 29.9–41.1 mm on the other 61 pairs; signals are kept, do not use `D19`–`D21` coordinates for distance scaling); (2) the *Scientific Data* article states 24 detectors whereas the deposited data contain 22 active detectors after one malfunctioning detector and its symmetric channels were excluded upstream.
 
 Note: Any timestamps appearing in `derivatives/neuralreport/` or `code/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
+- **Dark channels**: `S20_D21` at 760 and 850 nm in `sub-04` `ses-6` `task-right` `run-3` receives almost no light and shows no heartbeat; both rows are marked `bad` in `channels.tsv`. The same pair is dark in most of `run-2` but shows a heartbeat there, so it stays `good`. The signals are unchanged.
 
 ## Directory layout
 

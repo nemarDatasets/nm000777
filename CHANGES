@@ -2,6 +2,7 @@
   - Reconverted all 466 EEG recordings from the Figshare file EEG_FIF.zip (10.6084/m9.figshare.28904942.v1) to lossless BrainVision IEEE_FLOAT_32 with a placeholder date, replacing the quantized 16-bit .edf files.
   - Rebuilt all 475 SNIRF files value by value with placeholder date and time.
   - Regenerated derivatives/neuralreport/. This history shortened (2026-12-28).
+  - Marked S20_D21 at 760 and 850 nm in sub-04 ses-6 right run-3 as bad (almost no light); one review note reworded (2026-12-28). No recording changed.
 
 1.0.27	2026-12-26
   - Rewrote all 475 SNIRF files as new HDF5 files. Every dataset and attribute is unchanged.
