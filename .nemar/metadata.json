@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multisession fNIRS-EEG data of Post-Stroke Motor Recovery: Recordings During Intact and Paretic Hand Movements",
-  "description": "A multisession dataset of simultaneous fNIRS and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis, collected over up to six sessions during cued movements of the intact and paretic hands. fNIRS data are stored as optical density at 760 and 850 nm, and EEG is recorded over sensorimotor sites. The BIDS conversion supports research on motor recovery, multimodal neuroimaging and rehabilitation-related brain activity.",
-  "methods_description": "fNIRS was recorded with NIRx NIRSport 16x16 and 8x8 systems (70 source-detector pairs, 760/850 nm, about 13.56 Hz). EEG, ECG and hand-muscle EMG were recorded simultaneously with an MCS NVX-52 amplifier at 500 Hz. Participants performed left- or right-hand movements cued by visual flashes across multiple sessions.",
+  "description": "A multisession dataset of simultaneous functional near-infrared spectroscopy (fNIRS) and EEG/ECG/EMG recordings from 16 patients with post-stroke upper-limb hemiparesis. Participants performed cued movements with the intact and the paretic hand across up to six sessions, which supports study of motor recovery. This BIDS copy provides fNIRS optical density in SNIRF format and EEG in BrainVision format, with events and optode information.",
+  "methods_description": "fNIRS was recorded at 760 and 850 nm with NIRx NIRSport 16x16 and 8x8 systems at about 13.56 Hz, giving 70 source-detector pairs per recording. EEG (8 channels), ECG and 2 EMG channels were recorded with an MCS NVX-52 at 500 Hz. Participants performed cued left- or right-hand movements across multiple sessions. The data were converted to BIDS, with acquisition dates anonymized.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -94,7 +94,7 @@
     "nirs"
   ],
   "sizes": [
-    "9.78 GB (947 files)"
+    "4.57 GB (942 files)"
   ],
   "formats": [
     ".eeg",
@@ -110,5 +110,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2f47cbd20f3fd1dd64f993060b259a49973d68fa39b8279ace2ab00de70681fe"
+  "source_hash": "2ceea2df43c0979523ca5b5679d444360d7cdfe30350d77312b49676fc4b8120"
 }
